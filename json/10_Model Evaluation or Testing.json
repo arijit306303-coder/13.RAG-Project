@@ -1,0 +1,1199 @@
+[
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 0,
+        "end": 2,
+        "text": " Hello and welcome friends to 5 minutes engineering"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 2,
+        "end": 4,
+        "text": " Today's video is going to be really amazing"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 4,
+        "end": 6,
+        "text": " because in today's video"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 6,
+        "end": 8,
+        "text": " our model is trained"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 8,
+        "end": 10,
+        "text": " but we have to test it"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 10,
+        "end": 12,
+        "text": " to find the accuracy score"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 12,
+        "end": 14,
+        "text": " Now what is the difference between the score and accuracy score"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 14,
+        "end": 16,
+        "text": " You will get answers to many such questions"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 16,
+        "end": 18,
+        "text": " in this video so stay tuned"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 18,
+        "end": 20,
+        "text": " in the next few minutes everything will be clear"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 20,
+        "end": 22,
+        "text": " So see let's start from the beginning"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 22,
+        "end": 24,
+        "text": " Here we have"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 24,
+        "end": 26,
+        "text": " load iris"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 26,
+        "end": 28,
+        "text": " i.e. iris data which we have also"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 28,
+        "end": 32.24,
+        "text": " data set, which we have discussed in the previous video."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 32.24,
+        "end": 41.739998,
+        "text": " And then, the funda of train and test split, which we have discussed in the previous video,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 41.739998,
+        "end": 48.64,
+        "text": " that how we divide our given respective data set into four parts and two parts of those"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 48.64,
+        "end": 52.68,
+        "text": " four parts use training and two parts use testing."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 52.68,
+        "end": 54.5,
+        "text": " So, the funda is installed here."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 54.5,
+        "end": 59.06,
+        "text": " and as you can see here is my iris dataset which holds categorical data"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 59.06,
+        "end": 61.06,
+        "text": " so this becomes a classification task"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 61.06,
+        "end": 63.56,
+        "text": " so I have given a classification algorithm called logistic regression"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 63.56,
+        "end": 69.4,
+        "text": " about which you can see the details and its mathematical previous intuition in the machine learning playlist"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 69.4,
+        "end": 74.42,
+        "text": " do go and see it, I have explained logistic regression with a very amazing numerical example"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 74.42,
+        "end": 78.54,
+        "text": " after that, see its model is called CLF"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 78.54,
+        "end": 81.86,
+        "text": " to train it, I give training data in fit method"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 81.86,
+        "end": 85.36,
+        "text": " Now, let's come to the main topic which is today's video."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 85.36,
+        "end": 87.36,
+        "text": " We have to test it."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 87.36,
+        "end": 89.36,
+        "text": " We have to give testing data."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 89.36,
+        "end": 91.36,
+        "text": " So, we have two options."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 91.36,
+        "end": 93.36,
+        "text": " One is score and other is accuracy score."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 95.36,
+        "end": 97.36,
+        "text": " Both have a thin line of difference."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 97.36,
+        "end": 99.36,
+        "text": " Which I am going to explain to you today."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 99.36,
+        "end": 102.36,
+        "text": " So, let's come to our board to find out the difference."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 102.36,
+        "end": 104.36,
+        "text": " Here is the board."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 104.36,
+        "end": 106.36,
+        "text": " And here, I am going to clearly tell you."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 106.36,
+        "end": 108.36,
+        "text": " See, this is your data set."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 108.36,
+        "end": 111.36,
+        "text": " It has four equal pieces."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 111.36,
+        "end": 114,
+        "text": " and these two pieces"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 114,
+        "end": 116.32,
+        "text": " I have used for training"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 116.32,
+        "end": 118.32,
+        "text": " and these two pieces"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 118.32,
+        "end": 120.32,
+        "text": " we are going to use for testing"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 120.32,
+        "end": 122.32,
+        "text": " I am denoting it with small t"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 122.32,
+        "end": 140.7805,
+        "text": " now you understood it this is your x test this is your your Y test It like a question answer And this answer has to predict your model which I call Y predicted So these are some terminologies which should be clear to you"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 140.7805,
+        "end": 142.7005,
+        "text": " For example, I am asking a question."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 143.4005,
+        "end": 150.0205,
+        "text": " I studied for so many hours, watched TV for so many hours, played for so many hours."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 151.3405,
+        "end": 152.6005,
+        "text": " So, these three parameters are there."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 152.8405,
+        "end": 158.4205,
+        "text": " The question is that I studied for so many hours, watched TV for so many hours and played for so many hours."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 159.1005,
+        "end": 162.3405,
+        "text": " Now, tell me how many marks will I get in the exam?"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 162.78049,
+        "end": 164.6205,
+        "text": " So, marks actually depend on all these activities."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 165.4805,
+        "end": 167.4005,
+        "text": " On the time duration in terms of hours."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 167.7405,
+        "end": 168.7005,
+        "text": " This is my problem statement."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 169.1205,
+        "end": 170.22049,
+        "text": " So, I gave my question."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 170.7805,
+        "end": 174.7805,
+        "text": " Now, the answer will predict the model on the basis of its training."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 174.7805,
+        "end": 178.7805,
+        "text": " Earlier, it had seen some such behavior in the training data."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 178.7805,
+        "end": 180.7805,
+        "text": " So, it has trained. Now, I will take the prediction from it."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 180.7805,
+        "end": 182.7805,
+        "text": " So, what does the score do here?"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 182.7805,
+        "end": 187.78049,
+        "text": " Now, see, respectively, what is your score doing?"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 187.78049,
+        "end": 191.78049,
+        "text": " It takes your question, X test."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 191.78049,
+        "end": 194.78049,
+        "text": " And, the answer, means the answer,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 194.78049,
+        "end": 197.78049,
+        "text": " Now, I will tell you distinguishingly,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 197.78049,
+        "end": 202.78049,
+        "text": " I will tell you that what is the relative way you have to keep the analogy in your mind"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 202.78049,
+        "end": 204.78049,
+        "text": " that is relative way you have to keep the analogy in your mind"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 204.78049,
+        "end": 207.78049,
+        "text": " XT is like the question paper"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 207.78049,
+        "end": 214.78049,
+        "text": " the YP that is your answer sheet that you are writing you are a model"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 214.78049,
+        "end": 217.78049,
+        "text": " you have been training in the last night before the exam"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 217.78049,
+        "end": 220.78049,
+        "text": " so you have been trained now you are doing the test"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 220.78049,
+        "end": 222.78049,
+        "text": " so this is the answer sheet that you are writing"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 222.78049,
+        "end": 226.78049,
+        "text": " and YT is the answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 226.78049,
+        "end": 228.78049,
+        "text": " the person who is going to do the checking"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 228.78049,
+        "end": 230.78049,
+        "text": " of your answer sheet"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 230.78049,
+        "end": 232.78049,
+        "text": " has an ideal answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 232.78049,
+        "end": 234.78049,
+        "text": " so that is the answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 234.78049,
+        "end": 236.78049,
+        "text": " so what I do is"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 236.78049,
+        "end": 238.78049,
+        "text": " I give my question paper in my score method"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 238.78049,
+        "end": 240.78049,
+        "text": " and my answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 240.78049,
+        "end": 242.78049,
+        "text": " means I am writing answer key only"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 242.78049,
+        "end": 244.78049,
+        "text": " I give my answer key YT"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 244.78049,
+        "end": 246.78049,
+        "text": " now you know what happens"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 246.78049,
+        "end": 248.78049,
+        "text": " this score method"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 248.78049,
+        "end": 250.78049,
+        "text": " internally if you look inside this score method"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 250.78049,
+        "end": 262.161,
+        "text": " internally it calls predict method predict method is supplied by yt Yt method which we have supplied to it Which means the question which we have supplied to it it gives the question"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 262.161,
+        "end": 266.161,
+        "text": " After taking this question, the predict method returns the Yp method"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 266.161,
+        "end": 270.161,
+        "text": " So this respective method returns the answer sheet"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 270.161,
+        "end": 274.161,
+        "text": " Yp means actual answers by your respective model"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 274.161,
+        "end": 278.161,
+        "text": " And then after that, this is your answer sheet"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 278.161,
+        "end": 281.161,
+        "text": " I passed the answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 281.161,
+        "end": 283.401,
+        "text": " these two are matched"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 283.401,
+        "end": 286.161,
+        "text": " like our naturally examiner"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 286.161,
+        "end": 289.161,
+        "text": " here is the answer sheet and here is the answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 289.161,
+        "end": 292.161,
+        "text": " in both the answers the equality will be there"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 292.161,
+        "end": 295.161,
+        "text": " the distance will be less"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 295.161,
+        "end": 298.161,
+        "text": " the more your score will be the better your model is performing"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 298.161,
+        "end": 301.161,
+        "text": " the more your model is performing and"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 301.161,
+        "end": 304.161,
+        "text": " trained well this is also a proof"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 304.161,
+        "end": 307.161,
+        "text": " that you have used the pre-processing techniques"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 307.161,
+        "end": 312.721,
+        "text": " model include kiya hai for the training purpose on the data wo bilkul sahi kiya hai yeh praman"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 312.721,
+        "end": 317.981,
+        "text": " ho jata hai achche score ka ki train bohot badia hua hai uske liye aapne jo kaam kiya"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 317.981,
+        "end": 322.601,
+        "text": " woh bohot badia kiya hai to yeh cheez apni aap ek tick mark ho jati hai to agar score"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 322.601,
+        "end": 327.021,
+        "text": " hai to fir accuracy score mein kya farak hai what do you mean by accuracy score accuracy"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 327.021,
+        "end": 332.94098,
+        "text": " score ek metric ka apna ek function hai jis accuracy score ko mai kya karta ho bata hai"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 332.94098,
+        "end": 339.94098,
+        "text": " I don't give a question, I directly give it predictions and give the answer."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 339.94098,
+        "end": 343.94098,
+        "text": " Something like this."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 343.94098,
+        "end": 345.94098,
+        "text": " This is the difference."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 345.94098,
+        "end": 355.94098,
+        "text": " Score calls internally predict but your respectively accuracy score method does not call internally predict because it is not needed."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 355.94098,
+        "end": 360.94098,
+        "text": " Internally predict is called when you have to get prediction from your model."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 360.94098,
+        "end": 363.94098,
+        "text": " I have already given the prediction"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 363.94098,
+        "end": 365.94098,
+        "text": " I called externally predict"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 365.94098,
+        "end": 368.94098,
+        "text": " and then I provided accuracy score to its answers"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 368.94098,
+        "end": 371.94098,
+        "text": " so actually its answer and its answer is the same"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 371.94098,
+        "end": 373.94098,
+        "text": " which I have to show you"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 373.94098,
+        "end": 376.94098,
+        "text": " so let's come to the screen and see the matter"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 376.94098,
+        "end": 378.94098,
+        "text": " so we have seen this funda"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 378.94098,
+        "end": 379.94098,
+        "text": " it has trained here"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 379.94098,
+        "end": 391.7815,
+        "text": " now see what I have done in testing model name score to test it and then I have given your question here your answer key"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 391.7815,
+        "end": 395.4415,
+        "text": " and I have got the score here, one, that means one hundred percent, you are performing very"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 395.4415,
+        "end": 401.7415,
+        "text": " well brother, on testing data, your answer is not wrong, your answer is not wrong, you"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 401.7415,
+        "end": 406.48148,
+        "text": " are going very well, as much as you should not go, you are going very well, okay."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 406.48148,
+        "end": 408.88147,
+        "text": " Now, the next method is to apply the accuracy score."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 408.88147,
+        "end": 410.08148,
+        "text": " So, for that, what will I need?"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 410.08148,
+        "end": 411.08148,
+        "text": " I will need predictions."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 411.6815,
+        "end": 412.58148,
+        "text": " So, what I did is,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 412.58148,
+        "end": 416.48148,
+        "text": " I called the prediction method from my model."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 416.48148,
+        "end": 418.2815,
+        "text": " I gave it a question paper."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 418.2815,
+        "end": 421.2815,
+        "text": " It gave me the answer on the basis of its question paper,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 421.2815,
+        "end": 422.2815,
+        "text": " why predicted."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 422.2815,
+        "end": 423.6815,
+        "text": " It gave me the answer sheet."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 423.6815,
+        "end": 427.88147,
+        "text": " So, I provided the same answer sheet to my accuracy score method."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 427.88147,
+        "end": 430.1815,
+        "text": " And provided the answer I had done."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 430.1815,
+        "end": 431.88147,
+        "text": " And see, I got the same answer."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 432.2815,
+        "end": 433.7815,
+        "text": " I got the same accuracy score."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 433.7815,
+        "end": 434.7815,
+        "text": " Are you able to understand?"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 434.7815,
+        "end": 436.6215,
+        "text": " exactly 100% 100%"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 436.6215,
+        "end": 439.4615,
+        "text": " another thing which you might have noticed"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 439.4615,
+        "end": 440.5015,
+        "text": " is"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 440.5015,
+        "end": 443.42148,
+        "text": " if you haven't noticed"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 443.42148,
+        "end": 444.2815,
+        "text": " then let me tell you"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 444.2815,
+        "end": 445.88147,
+        "text": " score method is"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 445.88147,
+        "end": 448.2215,
+        "text": " with your respective model"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 448.2215,
+        "end": 450.7215,
+        "text": " which is logistic regression model"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 450.7215,
+        "end": 453.60147,
+        "text": " so logistic regression model dot score"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 453.60147,
+        "end": 455.6215,
+        "text": " but here it is not like that"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 455.6215,
+        "end": 457.2215,
+        "text": " here it is not like that"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 457.2215,
+        "end": 459.6815,
+        "text": " here accuracy score is like a stand alone function"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 459.6815,
+        "end": 462.00146,
+        "text": " which you have to compare"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 462.00146,
+        "end": 462.9615,
+        "text": " two things"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 462.9615,
+        "end": 464.9615,
+        "text": " So, one is prediction and other is actual answer."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 464.9615,
+        "end": 466.9615,
+        "text": " If I do this,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 466.9615,
+        "end": 468.9615,
+        "text": " if I do this, that this respective model of mine,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 468.9615,
+        "end": 470.9615,
+        "text": " with the help of this"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 470.9615,
+        "end": 472.9615,
+        "text": " dot product, I am trying to call this function,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 472.9615,
+        "end": 474.9615,
+        "text": " trying to execute it,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 474.9615,
+        "end": 476.9615,
+        "text": " then see what error it will throw on your face."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 478.9615,
+        "end": 480.9615,
+        "text": " Attribute error. Logistic"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 480.9615,
+        "end": 482.9615,
+        "text": " regression object has no attribute"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 482.9615,
+        "end": 484.9615,
+        "text": " accuracy score. This is what I said."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 484.9615,
+        "end": 486.9615,
+        "text": " That in your logistic regression,"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 486.9615,
+        "end": 488.9615,
+        "text": " there is no such"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 488.9615,
+        "end": 490.9615,
+        "text": " accuracy score method."
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 490.9615,
+        "end": 493.30148,
+        "text": " you can use the score name"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 493.30148,
+        "end": 495.30148,
+        "text": " but, did error come on the score name?"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 495.30148,
+        "end": 496.30148,
+        "text": " no, error came on the accuracy"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 496.30148,
+        "end": 498.30148,
+        "text": " that's why we call funda"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 498.30148,
+        "end": 500.30148,
+        "text": " directly according to this"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 500.30148,
+        "end": 502.30148,
+        "text": " and the result is in front of you"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 502.30148,
+        "end": 504.30148,
+        "text": " so, this was clear cut, full differentiation"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 504.30148,
+        "end": 506.30148,
+        "text": " plus internal back-end details"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 506.30148,
+        "end": 508.30148,
+        "text": " which you wanted to know"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 508.30148,
+        "end": 510.30148,
+        "text": " I think you understood"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 510.30148,
+        "end": 512.3015,
+        "text": " if you understood, then like this video"
+    },
+    {
+        "number": "10",
+        "title": "Model Evaluation or Testing",
+        "start": 512.3015,
+        "end": 514.3015,
+        "text": " and share this video with all your friends"
+    }
+]

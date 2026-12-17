@@ -1,0 +1,1143 @@
+[
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 0,
+        "end": 2,
+        "text": " Hello and welcome friends to 5 minutes engineering"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 2,
+        "end": 4,
+        "text": " Today's video is going to be amazing"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 4,
+        "end": 6,
+        "text": " because in today's video"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 6,
+        "end": 8,
+        "text": " we will go ahead in the series of sklearn"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 8,
+        "end": 10,
+        "text": " and we will know about train test split"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 10,
+        "end": 12,
+        "text": " although in the code snippet"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 12,
+        "end": 14,
+        "text": " you can see only 4 lines"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 14,
+        "end": 16,
+        "text": " but behind this"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 16,
+        "end": 18,
+        "text": " there is a deep conspiracy"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 18,
+        "end": 20,
+        "text": " by thinking a lot"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 20,
+        "end": 22,
+        "text": " these things have been implemented here"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 22,
+        "end": 24,
+        "text": " and what is that conspiracy"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 24,
+        "end": 26,
+        "text": " what is that thinking"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 26,
+        "end": 28,
+        "text": " that is going to be presented in the next few minutes"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 28,
+        "end": 32,
+        "text": " I am going to present you. So, first of all, let's understand the need of train test split."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 32,
+        "end": 36,
+        "text": " For that, let's come to our board. Now, look here. Train test split."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 36,
+        "end": 40,
+        "text": " You understand it as, respectively, what is happening now is training."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 40,
+        "end": 44,
+        "text": " Suppose, you have an exam or an interview. That is your testing."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 44,
+        "end": 48,
+        "text": " Now, the knowledge you are getting here, you are training your mind."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 48,
+        "end": 52,
+        "text": " You are like a model. What you are training is above the given data."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 52,
+        "end": 56,
+        "text": " Now, if you ask the same question in the interview,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 56,
+        "end": 60,
+        "text": " So, you have it in your mind, you will tell it immediately, is it right or not?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 60,
+        "end": 68,
+        "text": " Means, what I mean to say is that if I train you on the same data, same questions and test you,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 68,
+        "end": 75,
+        "text": " then you will be very easy that I will read this question, this question is going to come, is it correct or not?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 75,
+        "end": 80,
+        "text": " But will that be real training? Will that be real training? No, you also know this."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 80,
+        "end": 88.3,
+        "text": " That's why we keep some part of our data unseen, hidden, and don't reveal it in the training phase."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 88.3,
+        "end": 92.6,
+        "text": " That is, if you look carefully, this is our entire dataset."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 92.6,
+        "end": 103.2,
+        "text": " There are many columns in it, for example, column number 1, column number 2, column number 3, column number 4, column number 5, column number 6, column number 7."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 103.2,
+        "end": 106.2,
+        "text": " It was for a reason."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 106.2,
+        "end": 111.2,
+        "text": " So, 7 is here and I have a lot of rows here."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 111.2,
+        "end": 115.2,
+        "text": " So, what we do here is, respectively if you understand the thing first,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 115.2,
+        "end": 120.2,
+        "text": " then some portion, some portion means you understand like this,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 120.2,
+        "end": 126.2,
+        "text": " 70, normally I am talking, generally, ok, 70 to 80% of the data is,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 126.2,
+        "end": 138.59329,
+        "text": " I am denoting it as training you use it in the training phase And the data which is left over which you can take out now 30 to 20 of your data is left over"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 138.59329,
+        "end": 140.59329,
+        "text": " I am denoting it as small t for testing."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 140.59329,
+        "end": 142.59329,
+        "text": " So, what happens with this?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 142.59329,
+        "end": 144.59329,
+        "text": " Your data increases in two parts."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 144.59329,
+        "end": 146.59329,
+        "text": " This upper part is used for training"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 146.59329,
+        "end": 148.59329,
+        "text": " and this is used for testing."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 148.59329,
+        "end": 150.59329,
+        "text": " So, here are some questions"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 150.59329,
+        "end": 152.59329,
+        "text": " which are unseen."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 152.59329,
+        "end": 154.59329,
+        "text": " Which actually"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 154.59329,
+        "end": 157.2933,
+        "text": " They will check your actual ability."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 157.3533,
+        "end": 159.1933,
+        "text": " They will check your training by testing your training."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 159.3333,
+        "end": 161.6533,
+        "text": " They will check how you have trained."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 162.1933,
+        "end": 166.6933,
+        "text": " And to implement this funding, our train test is very skillful."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 167.1733,
+        "end": 169.1733,
+        "text": " But this is incomplete picture."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 169.6133,
+        "end": 172.0333,
+        "text": " Yes, you are saying that you have explained everything."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 172.2533,
+        "end": 173.3933,
+        "text": " But this is not complete."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 173.8933,
+        "end": 177.1333,
+        "text": " This is not complete because there is one more split left."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 177.1333,
+        "end": 180.4933,
+        "text": " And genuinely if I tell you, then that is our split number one."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 181.0333,
+        "end": 182.2333,
+        "text": " Let's consider this way."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 182.2333,
+        "end": 187.4333,
+        "text": " this vertical split is split number 1"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 187.4333,
+        "end": 193.43329,
+        "text": " this split is done based upon x and y"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 193.43329,
+        "end": 195.93329,
+        "text": " independent and dependent variable"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 195.93329,
+        "end": 199.43329,
+        "text": " which we have discussed in many projects"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 199.43329,
+        "end": 202.7333,
+        "text": " and in machine learning playlist and one shots"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 202.7333,
+        "end": 205.93329,
+        "text": " x is independent variable and y is dependent"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 205.93329,
+        "end": 207.7333,
+        "text": " means y is your feature"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 207.7333,
+        "end": 211.7333,
+        "text": " the seventh variable is your 1,2,3,4,5,6"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 211.7333,
+        "end": 216.9733,
+        "text": " depends on these values, these features values and this is your independent, this does not"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 216.9733,
+        "end": 221.9733,
+        "text": " depend on the 7th way but this impact the 7th way, these are the factors."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 221.9733,
+        "end": 225.9733,
+        "text": " For example, if you get good marks in the exam, this depends on whom?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 225.9733,
+        "end": 229.9733,
+        "text": " This depends on you, this depends on your book, this depends on 5 minutes engineering"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 229.9733,
+        "end": 235.9733,
+        "text": " videos, so all these factors that depend on others are independent variables and your"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 235.9733,
+        "end": 240.9733,
+        "text": " marks are dependent variables because it depends on all these factors."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 240.9733,
+        "end": 245.9733,
+        "text": " If you look carefully, then there are 4 pieces of my entire table data set."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 245.9733,
+        "end": 248.9733,
+        "text": " This is split number 1, vertical split and this is split number 2,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 248.9733,
+        "end": 251.9733,
+        "text": " that is horizontal split based upon training and testing."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 251.9733,
+        "end": 255.9733,
+        "text": " So, these 4 pieces generated here, let's name them."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 255.9733,
+        "end": 271.8266,
+        "text": " Like famous nomenclature XT means that your independent variable feature data which is going to be used in trainings and here I say Y T is dependent variable features data that can be used in trainings"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 271.9466,
+        "end": 278.6066,
+        "text": " i say x t is independent dependent variable feature data used in testing."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 278.8466,
+        "end": 285.30658,
+        "text": " I say, y t independent dependent feature data used in testing."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 285.3466,
+        "end": 287.3466,
+        "text": " These 4 elements are there to be used in our exercise."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 287.3466,
+        "end": 294.3466,
+        "text": " So, this is the fundamental set to understand that code which is very small but see how much story was behind it."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 294.3466,
+        "end": 301.3466,
+        "text": " So, here we get train test print from our sklearn model selection and use the same method directly."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 301.3466,
+        "end": 305.3466,
+        "text": " Now see, we are going to talk about our sklearn. There are many datasets."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 305.3466,
+        "end": 310.3466,
+        "text": " One of them is a very popular dataset which you might have heard about. That is an iris dataset."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 310.3466,
+        "end": 315.3466,
+        "text": " So, I can directly load that from my sklearn and I get iris dataset here."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 315.3466,
+        "end": 319.3466,
+        "text": " Don't worry, we will discuss about this in detail in the upcoming videos."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 319.3466,
+        "end": 322.3466,
+        "text": " I will show you the target variable by bisecting it."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 322.3466,
+        "end": 325.3466,
+        "text": " Then, we will discuss about the sepal length, sepal width, petal length, petal width,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 325.3466,
+        "end": 330.3466,
+        "text": " and many other things related to data understanding in SQL Learn."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 330.3466,
+        "end": 333.3466,
+        "text": " We will explore this data set more at that time."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 333.3466,
+        "end": 335.3466,
+        "text": " But, what is our main topic now?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 335.3466,
+        "end": 338.3466,
+        "text": " Our main priority now is that this data,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 338.3466,
+        "end": 341.3466,
+        "text": " Its respectively is X."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 341.3466,
+        "end": 345.3466,
+        "text": " This is X, means it is an independent feature variable."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 345.3466,
+        "end": 348.3466,
+        "text": " Means it is your sepal length, sepal width, petal length, petal width."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 348.3466,
+        "end": 351.3466,
+        "text": " And this is your target, these are your species."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 351.3466,
+        "end": 353.3466,
+        "text": " You get to see three types of species in this data."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 353.3466,
+        "end": 354.3466,
+        "text": " This is a classification task."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 354.3466,
+        "end": 356.3466,
+        "text": " Basically, setosa, versicolor, virginica."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 356.3466,
+        "end": 359.3466,
+        "text": " And here you have to tell in this method,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 359.3466,
+        "end": 363.3466,
+        "text": " while doing train split, that how much percentage you have to split."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 363.3466,
+        "end": 365.3466,
+        "text": " Means how much test size you have to keep."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 365.3466,
+        "end": 367.3466,
+        "text": " You can also keep the train size as an option."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 367.3466,
+        "end": 369.3466,
+        "text": " That is also a parameter available."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 369.3466,
+        "end": 371.3466,
+        "text": " I told you to keep the test size of 20."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 371.3466,
+        "end": 373.3466,
+        "text": " That means automatically your train size becomes 80%."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 373.3466,
+        "end": 375.3466,
+        "text": " And about random state,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 375.3466,
+        "end": 377.3466,
+        "text": " we have already discussed it."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 377.3466,
+        "end": 379.3466,
+        "text": " Basically, if I mention it here also,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 379.3466,
+        "end": 381.3466,
+        "text": " see, random state is a parameter"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 381.3466,
+        "end": 383.3466,
+        "text": " which is the four"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 383.3466,
+        "end": 385.3466,
+        "text": " that you are going to get to eat,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 385.3466,
+        "end": 387.34656,
+        "text": " the four pieces that you were getting,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 387.34656,
+        "end": 389.34656,
+        "text": " see this, where did it go?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 389.34656,
+        "end": 401.67987,
+        "text": " This one this two this three this four you are going to get these four X train X test Y train Y test I have just said this I have just named this so in these 4 your respectively sample combinations"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 401.91986,
+        "end": 402.85986,
+        "text": " keep them constant,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 403.55988,
+        "end": 404.35986,
+        "text": " keep them consistent,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 404.77988,
+        "end": 405.77988,
+        "text": " for every execution,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 405.91986,
+        "end": 406.8199,
+        "text": " this is your random state,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 407.05988,
+        "end": 407.45987,
+        "text": " and in that,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 407.45987,
+        "end": 408.11987,
+        "text": " you can assign any number,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 408.93988,
+        "end": 409.59988,
+        "text": " with every number,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 409.93988,
+        "end": 410.85986,
+        "text": " your constant,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 410.99988,
+        "end": 412.59988,
+        "text": " consistent combination of data,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 412.67987,
+        "end": 413.27988,
+        "text": " is connected,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 414.27988,
+        "end": 415.13986,
+        "text": " and then,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 415.33987,
+        "end": 415.71988,
+        "text": " let's say,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 415.77988,
+        "end": 416.7599,
+        "text": " I have this whole,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 416.7599,
+        "end": 417.29987,
+        "text": " whole character,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 417.4799,
+        "end": 418.41986,
+        "text": " what to do next,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 418.63986,
+        "end": 419.41986,
+        "text": " I will tell you,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 419.41986,
+        "end": 422.41986,
+        "text": " But for now, just understand that this is a classification task."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 422.41986,
+        "end": 425.41986,
+        "text": " So, for this classification algorithm like logistic regression,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 425.41986,
+        "end": 428.41986,
+        "text": " about which you will get detailed video in machine learning playlist."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 428.41986,
+        "end": 432.41986,
+        "text": " We make object of that only and then through fit method,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 432.41986,
+        "end": 434.41986,
+        "text": " see I have given specifically training data."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 434.41986,
+        "end": 436.41986,
+        "text": " See training, I had said that during training,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 436.41986,
+        "end": 438.41986,
+        "text": " we have to give training data only."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 438.41986,
+        "end": 440.41986,
+        "text": " So, this 80% of data is used for training."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 440.41986,
+        "end": 444.41986,
+        "text": " And your logistic regression has successfully run."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 444.41986,
+        "end": 446.41986,
+        "text": " Your model has been trained here."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 446.41986,
+        "end": 448.41986,
+        "text": " Its proof can be seen in output 3."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 448.41986,
+        "end": 455.41986,
+        "text": " and once this thing is done, once it is done, after that you have to test it and for that"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 455.41986,
+        "end": 457.41986,
+        "text": " we give our testing data."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 457.41986,
+        "end": 458.41986,
+        "text": " Are you able to understand the thing?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 458.41986,
+        "end": 459.41986,
+        "text": " Are you able to see both the phases?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 459.41986,
+        "end": 463.41986,
+        "text": " I am going to go in more depth, don't worry, fit method, many more things are going to"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 463.41986,
+        "end": 469.41986,
+        "text": " come but for now our focus is this is the training phase, the training data, it's like"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 469.41986,
+        "end": 472.41986,
+        "text": " a question answer, question answer."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 472.41986,
+        "end": 476.41986,
+        "text": " So if you see here, then this is your respectively question, what brother, I have studied for"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 476.41986,
+        "end": 481.01987,
+        "text": " I studied for so many hours, watched so many 5-minutes of videos, referred so many books,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 481.01987,
+        "end": 484.41986,
+        "text": " spent so much time with so many friends, watched so many TV shows,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 484.41986,
+        "end": 486.91986,
+        "text": " and now tell me how much will my marks be?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 486.91986,
+        "end": 489.91986,
+        "text": " So, this is like a question and this is your answer."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 489.91986,
+        "end": 491.71988,
+        "text": " The why is the answer."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 491.71988,
+        "end": 494.3199,
+        "text": " So, exactly we gave the question and answer for the training."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 494.3199,
+        "end": 497.61987,
+        "text": " And what happens in the score method, that too we will discuss further."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 497.61987,
+        "end": 500.8199,
+        "text": " But here we are evaluating our model,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 500.8199,
+        "end": 502.8199,
+        "text": " that how you are performing on the testing data,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 502.8199,
+        "end": 505.41986,
+        "text": " because you did not see this data during the training."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 505.41986,
+        "end": 508.91986,
+        "text": " You have only seen the training data, not the testing data."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 508.91986,
+        "end": 510.41986,
+        "text": " So, now tell me what is the score?"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 510.41986,
+        "end": 513.41986,
+        "text": " So, he has shown a 100% score on the testing data."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 513.41986,
+        "end": 515.91986,
+        "text": " So, we have to understand some things in this way."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 515.91986,
+        "end": 518.91986,
+        "text": " We are going to go in more detail and depth in the upcoming videos."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 518.91986,
+        "end": 520.91986,
+        "text": " But for now, if you have understood this matter,"
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 520.91986,
+        "end": 522.41986,
+        "text": " then like this video."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 522.41986,
+        "end": 523.91986,
+        "text": " Subscribe to our channel quickly."
+    },
+    {
+        "number": "8",
+        "title": "Train",
+        "start": 523.91986,
+        "end": 526.41986,
+        "text": " Thanks a lot, friends, for watching this video."
+    }
+]

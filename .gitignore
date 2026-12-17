@@ -1,0 +1,9 @@
+.env
+
+audios/
+videos/
+unused/
+
+__pycache__/
+.venv/
+venv/

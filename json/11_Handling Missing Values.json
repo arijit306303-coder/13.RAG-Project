@@ -1,0 +1,1857 @@
+[
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 0,
+        "end": 2,
+        "text": " Hello and welcome friends to 5 minutes engineering"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 2,
+        "end": 4,
+        "text": " Today's video is going to be amazing"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 4,
+        "end": 6,
+        "text": " because in today's video"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 6,
+        "end": 8,
+        "text": " we are going to talk about"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 8,
+        "end": 10,
+        "text": " how we can handle the missing values in our data"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 10,
+        "end": 12,
+        "text": " with the help of our scikit learn"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 12,
+        "end": 14,
+        "text": " and for this"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 14,
+        "end": 16,
+        "text": " our scikit learn has a hero"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 16,
+        "end": 18,
+        "text": " this hero's name is"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 18,
+        "end": 20,
+        "text": " Imputor"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 20,
+        "end": 22,
+        "text": " now see"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 22,
+        "end": 24,
+        "text": " imputor is also available"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 24,
+        "end": 26,
+        "text": " here which is primarily used"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 26,
+        "end": 28,
+        "text": " in focus"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 28,
+        "end": 34.96,
+        "text": " used in the software. Today we will discuss about them. Simple imputer, KNN imputer. What are the"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 34.96,
+        "end": 42.04,
+        "text": " ways of both, what is the variant, what is the alternative, all these things will be discussed in great detail today."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 42.04,
+        "end": 48.88,
+        "text": " So see, the small data on which we have to do all this work is the two columns of age and salary,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 48.88,
+        "end": 56,
+        "text": " feature, attribute, which is called call. And in it, our rows, sample, observation, record, which is called"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 56,
+        "end": 59,
+        "text": " 25, 30, 28, where is the middle one?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 59,
+        "end": 62,
+        "text": " 9, 9, 2 9, where is it?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 62,
+        "end": 65,
+        "text": " Did you make a mistake in data entry?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 65,
+        "end": 68,
+        "text": " You missed it, you couldn't mention the age."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 68,
+        "end": 71,
+        "text": " So here 9 means missing value is registered."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 71,
+        "end": 74,
+        "text": " Now we have to handle this, what should be kept in place of this value?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 74,
+        "end": 77,
+        "text": " Very important."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 77,
+        "end": 80,
+        "text": " Similarly, the salary is also in the same condition."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 80,
+        "end": 83,
+        "text": " 50,000, 60,000, 52,000, 58,000, okay but in the middle,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 83,
+        "end": 88.44,
+        "text": " you have not put it. You have given it directly. Is it right or not? Not a number. It is a"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 88.44,
+        "end": 93.24,
+        "text": " missing value. It is a simple thing. So, first of all, let's talk about simple."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 93.24,
+        "end": 100,
+        "text": " That is, simple imputer. Now, see, simple imputer does a very simple work. It has different"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 100,
+        "end": 107.979996,
+        "text": " types of strategies. Like one of the strategies is mean. One of the strategies is median."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 107.979996,
+        "end": 112.979996,
+        "text": " One of the very popular strategies is constant. So, these three strategies are used majorly"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 112.979996,
+        "end": 114.979996,
+        "text": " and see what it does."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 114.979996,
+        "end": 116.979996,
+        "text": " Let's say if I talk about mean."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 116.979996,
+        "end": 118.979996,
+        "text": " So what it does, let's say in age, these nan values are 2."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 118.979996,
+        "end": 120.979996,
+        "text": " What we do instead of them is,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 120.979996,
+        "end": 122.979996,
+        "text": " we add the available values of the same column,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 122.979996,
+        "end": 124.979996,
+        "text": " i.e. 25, 30, 28,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 124.979996,
+        "end": 126.979996,
+        "text": " and divide by 3."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 126.979996,
+        "end": 128.98,
+        "text": " i.e. mean."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 128.98,
+        "end": 130.98,
+        "text": " Why divide by 3? Because there are 3 values."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 130.98,
+        "end": 132.98,
+        "text": " So we have to find its average."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 132.98,
+        "end": 134.98,
+        "text": " So 25 plus 30 plus 28 divided by 3."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 134.98,
+        "end": 136.98,
+        "text": " So this is your mean."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 136.98,
+        "end": 138.98,
+        "text": " Something around 27.66"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 138.98,
+        "end": 140.98,
+        "text": " something like that."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 140.98,
+        "end": 150.98,
+        "text": " So, the value of 27.66 is kept in the place of this NAND. Similarly, it is also with the median which is the value of the middle."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 150.98,
+        "end": 160.98,
+        "text": " If you see 25, then 28, then 31. You have done something wrong. 25, 30, 28. How did you write 25, 28, 30?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 160.98,
+        "end": 168.98,
+        "text": " 30 first and 28 later. When we are taking out the median, we have to sort it from small to big. That's why it is 28."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 168.98,
+        "end": 171.98,
+        "text": " and here the value of the middle is 28"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 171.98,
+        "end": 175.37999,
+        "text": " so here you will keep 28 instead of 9"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 175.37999,
+        "end": 177.78,
+        "text": " this is the very important thing you need to understand"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 177.78,
+        "end": 179.48,
+        "text": " one more thing is constant"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 179.48,
+        "end": 181.08,
+        "text": " whatever value you want to keep"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 181.08,
+        "end": 183.87999,
+        "text": " 100,000 customized according to you"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 183.87999,
+        "end": 187.18,
+        "text": " but in all of these you have to remember one thing"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 187.18,
+        "end": 189.78,
+        "text": " that it is global nature"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 189.78,
+        "end": 190.98,
+        "text": " what is its nature?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 190.98,
+        "end": 192.08,
+        "text": " global"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 192.08,
+        "end": 194.78,
+        "text": " means if you compute a value"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 194.78,
+        "end": 198.68,
+        "text": " or decide a value through a constant strategy"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 198.68,
+        "end": 216.98848,
+        "text": " So it applies to all respective NANDs This NAND will also be let say I said age 100 then that age 100 will be applied in constant strategy here and here That is what the global nature holds Simple but it brings a lot of variation with it"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 216.98848,
+        "end": 221.98848,
+        "text": " And there is another type which is KNN, the nearest neighbor funda."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 221.98848,
+        "end": 225.98848,
+        "text": " We have discussed it with many numericals in machine learning."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 225.98848,
+        "end": 230.98848,
+        "text": " Refer to the ML playlist once, we have discussed it in great detail."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 230.98848,
+        "end": 232.98848,
+        "text": " k nearest neighbor"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 232.98848,
+        "end": 234.98848,
+        "text": " you just need to understand this much"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 234.98848,
+        "end": 236.98848,
+        "text": " nearest neighbor"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 236.98848,
+        "end": 238.98848,
+        "text": " what you have to understand is"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 238.98848,
+        "end": 240.98848,
+        "text": " nearest neighbor"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 240.98848,
+        "end": 242.98848,
+        "text": " you have to understand this"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 242.98848,
+        "end": 244.98848,
+        "text": " and on their basis you have to compute the value"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 244.98848,
+        "end": 246.98848,
+        "text": " now how it happens"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 246.98848,
+        "end": 248.98848,
+        "text": " lets say this is the first nan value"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 248.98848,
+        "end": 250.98848,
+        "text": " how will the imputer help me"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 250.98848,
+        "end": 252.98848,
+        "text": " to fill this value"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 252.98848,
+        "end": 254.98848,
+        "text": " its simple"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 254.98848,
+        "end": 256.98846,
+        "text": " this talks globally"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 256.98846,
+        "end": 258.98846,
+        "text": " and this talks locally"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 258.98846,
+        "end": 266.98846,
+        "text": " locally. So how is he talking locally? See this is the row in which the value of nan is visible under the age column."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 266.98846,
+        "end": 273.98846,
+        "text": " So if you don't know the age, then you know the salary. How much is the salary? Look carefully, understand this thing carefully."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 273.98846,
+        "end": 280.98846,
+        "text": " How much is the salary? 60,000. Now near the 60,000, which are the values of nearest neighbor?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 280.98846,
+        "end": 281.98846,
+        "text": " So, which are the values?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 281.98846,
+        "end": 284.98846,
+        "text": " So, see, it is 52, 58, 50."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 284.98846,
+        "end": 286.98846,
+        "text": " Who is the nearest?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 286.98846,
+        "end": 290.98846,
+        "text": " Let's say I take value 2 of K, that find 2 nearest neighbors."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 290.98846,
+        "end": 295.98846,
+        "text": " So, if we see 2 nearest neighbors around 60, then it is 52 and 58."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 295.98846,
+        "end": 299.98846,
+        "text": " But we cannot take 58 because his age is already NAN."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 299.98846,
+        "end": 301.98846,
+        "text": " So, we will ignore the 58 one."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 301.98846,
+        "end": 302.98846,
+        "text": " So, which one is left?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 302.98846,
+        "end": 304.98846,
+        "text": " So, 50 and 52 are left."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 304.98846,
+        "end": 305.98846,
+        "text": " Now, what we do?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 305.98846,
+        "end": 310.78848,
+        "text": " 50 and 52 salary is of which age?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 310.78848,
+        "end": 313.98846,
+        "text": " 50 salary is 25 and 52 is 28"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 313.98846,
+        "end": 314.98846,
+        "text": " so what we do is"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 314.98846,
+        "end": 318.98846,
+        "text": " 25 plus 28 divide by 2"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 318.98846,
+        "end": 323.48846,
+        "text": " take the average and place this value here"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 323.48846,
+        "end": 325.98846,
+        "text": " now you understood how it is locally"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 325.98846,
+        "end": 328.98846,
+        "text": " that by targeting a specific value"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 328.98846,
+        "end": 331.48846,
+        "text": " values are being computed here"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 331.48846,
+        "end": 332.48846,
+        "text": " it's not global"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 332.48846,
+        "end": 334.48846,
+        "text": " means if I give a value here"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 334.48846,
+        "end": 336.48846,
+        "text": " then it will be applied the same way."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 336.48846,
+        "end": 338.48846,
+        "text": " This is not the case."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 338.48846,
+        "end": 340.48846,
+        "text": " You have to understand this."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 340.48846,
+        "end": 342.48846,
+        "text": " And this is what the logic behind the"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 342.48846,
+        "end": 344.48846,
+        "text": " KNN imputer unit to understand."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 344.48846,
+        "end": 346.48846,
+        "text": " Now let's understand this quickly"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 346.48846,
+        "end": 348.48846,
+        "text": " from the implementation perspective."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 348.48846,
+        "end": 350.48846,
+        "text": " And here is our NumPy Pandas"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 350.48846,
+        "end": 352.48846,
+        "text": " which we have imported."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 352.48846,
+        "end": 354.48846,
+        "text": " Without which our machine learning"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 354.48846,
+        "end": 356.48846,
+        "text": " does not work."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 356.48846,
+        "end": 358.48846,
+        "text": " So NumPy Pandas is taken because"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 358.48846,
+        "end": 360.48846,
+        "text": " I can introduce the NAN values"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 360.48846,
+        "end": 362.48846,
+        "text": " in my respective age and salary"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 362.48846,
+        "end": 371.48846,
+        "text": " I have used pandas because I have to put this given data in a proper data frame in the table format."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 371.48846,
+        "end": 380.48846,
+        "text": " So, I have given this data to PD.DataFrame and when I printed the original data, you can see the age, salary, here Nain is here and here Nain is here."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 380.48846,
+        "end": 385.48846,
+        "text": " Now let's understand all the strategies one by one. First of all, Simple Imputer and KNN Imputer."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 385.48846,
+        "end": 389.48846,
+        "text": " I ordered from SQL and impute because both of them have work."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 389.48846,
+        "end": 392.48846,
+        "text": " So I said simple imputer keep your strategy mean."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 392.48846,
+        "end": 394.48846,
+        "text": " Means you have to calculate the average."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 394.48846,
+        "end": 397.48846,
+        "text": " So 25 plus 30 plus 28 divided by 3."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 397.48846,
+        "end": 401.48846,
+        "text": " So you can see 27.666 something answer is coming."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 401.48846,
+        "end": 404.48846,
+        "text": " Which is global and applying in all the nine values."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 404.48846,
+        "end": 407.48846,
+        "text": " So I said keep the strategy mean. Simple imputer object is made."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 407.48846,
+        "end": 420.01697,
+        "text": " Now what I have done basically The result you can see In which format is this In data format So what I said Brother give me a data frame for me what should happen in that there should be a response of simple imputer means"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 420.01697,
+        "end": 422.27695,
+        "text": " simple imputer.fit transform"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 422.27695,
+        "end": 423.99695,
+        "text": " means the behind the scene respectively"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 423.99695,
+        "end": 427.39697,
+        "text": " will calculate everything for the given data frame"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 427.39697,
+        "end": 428.65695,
+        "text": " which is your df"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 428.65695,
+        "end": 430.45697,
+        "text": " after calculating all that"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 430.45697,
+        "end": 433.31696,
+        "text": " those values should be visible in my data frame format"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 433.31696,
+        "end": 435.03696,
+        "text": " and on the name of columns"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 435.03696,
+        "end": 436.67697,
+        "text": " take the same name of df column"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 436.67697,
+        "end": 438.61694,
+        "text": " that is agent salary"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 438.61694,
+        "end": 447.61694,
+        "text": " same and then you get a simple data frame and I just printed this and the result is"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 447.61694,
+        "end": 453.61694,
+        "text": " 27.66 plus the salary fund is column wise applied this is the proof you will think sir"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 453.61694,
+        "end": 459.61694,
+        "text": " then it should be 27.66 here also no no no this is column wise average calculated and"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 459.61694,
+        "end": 465.61694,
+        "text": " columnary whatever your nan values are there it is applied on all of them like in our case"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 465.61694,
+        "end": 473.01697,
+        "text": " 55000 is seen in salary here. So, what we have done is 50,000 plus 60,000 plus 52,000 plus 58,000 divided by 4."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 473.01697,
+        "end": 479.61694,
+        "text": " The answer is 55000. That's why, your third value of NAN has come in place of this 55000."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 479.61694,
+        "end": 483.61694,
+        "text": " We can bring one more variation in this that instead of mean, we can take a median value."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 483.61694,
+        "end": 487.11694,
+        "text": " We can take a median value and as I told you, we will consider the center value."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 487.11694,
+        "end": 493.11694,
+        "text": " So, see here 28 has come. You have got 28 here. You have got, this one is not there."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 493.11694,
+        "end": 496.11694,
+        "text": " here it is already 28, here it is originally 28"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 496.11694,
+        "end": 499.11694,
+        "text": " instead of NAN, it is 28"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 499.11694,
+        "end": 502.11694,
+        "text": " because it was center, 25, 28, 30"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 502.11694,
+        "end": 505.11694,
+        "text": " so 28 was the center, but in this case, we can see 55"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 505.11694,
+        "end": 508.11694,
+        "text": " how is it possible? what is this matter?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 508.11694,
+        "end": 511.11694,
+        "text": " why is it showing 55 here? see, understand"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 511.11694,
+        "end": 514.11694,
+        "text": " we have 50000, 60000, so let's sort it"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 514.11694,
+        "end": 517.11694,
+        "text": " so first there is 50000, let's say"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 517.11694,
+        "end": 520.11694,
+        "text": " I consider it as K, 50K, then"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 520.11694,
+        "end": 524.11694,
+        "text": " 52k then after that 58k then after that 60k."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 524.11694,
+        "end": 526.11694,
+        "text": " We have sorted it. Now this is even."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 526.11694,
+        "end": 528.11694,
+        "text": " Earlier it was odd so the element of the middle came out directly."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 528.11694,
+        "end": 530.11694,
+        "text": " It was assigned. Here it is even."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 530.11694,
+        "end": 532.11694,
+        "text": " Here we have to do the computation. What we have to do?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 532.11694,
+        "end": 535.11694,
+        "text": " We add these two values of the middle and divide by 2."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 535.11694,
+        "end": 537.11694,
+        "text": " After adding, what we get? 110."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 537.11694,
+        "end": 539.11694,
+        "text": " How much is divided by 2? 55."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 539.11694,
+        "end": 541.11694,
+        "text": " And I have put K behind everyone."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 541.11694,
+        "end": 543.11694,
+        "text": " Means 55,055K is in front of you."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 543.11694,
+        "end": 546.11694,
+        "text": " The answer is present and it is kept in place of NAN."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 546.11694,
+        "end": 548.11694,
+        "text": " You can keep it constant too."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 548.11694,
+        "end": 552.11694,
+        "text": " I told you a technique that if you want to do something of your own"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 552.11694,
+        "end": 555.11694,
+        "text": " If you want to keep some value separate instead of mean and median"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 555.11694,
+        "end": 557.11694,
+        "text": " You can also put a strategy constant here"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 557.11694,
+        "end": 559.11694,
+        "text": " So as soon as I put a constant, oh my brother"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 559.11694,
+        "end": 561.11694,
+        "text": " Rest of the same same code"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 561.11694,
+        "end": 563.11694,
+        "text": " See this is the full code"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 563.11694,
+        "end": 565.11694,
+        "text": " This is the full code of the mean above"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 565.11694,
+        "end": 567.11694,
+        "text": " Same to same is"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 567.11694,
+        "end": 570.11694,
+        "text": " I am just changing the strategy and changing the output"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 570.11694,
+        "end": 573.11694,
+        "text": " Here it is zero"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 573.11694,
+        "end": 575.11694,
+        "text": " Zero for everyone"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 575.11694,
+        "end": 579.11694,
+        "text": " If you use a constant strategy, then you get to see zero everywhere."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 579.11694,
+        "end": 582.11694,
+        "text": " But if you want to control this constant value, then how will you do it?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 582.11694,
+        "end": 584.11694,
+        "text": " How will you control this value?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 584.11694,
+        "end": 586.11694,
+        "text": " So, for that, we have an option called fill value."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 586.11694,
+        "end": 590.11694,
+        "text": " Means, you see, if you want to keep the strategy constant, I agree."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 590.11694,
+        "end": 593.11694,
+        "text": " But that value should not be zero."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 593.11694,
+        "end": 596.11694,
+        "text": " I want the fill value to be let's say 10,000."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 596.11694,
+        "end": 600.11694,
+        "text": " Here, I don't want to say let's say in salary that zero salary is not good."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 600.11694,
+        "end": 603.11694,
+        "text": " Let's see, we will put salary of 10,000 there."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 603.11694,
+        "end": 606.11694,
+        "text": " where ever there is a missing value then we will see later, right?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 606.11694,
+        "end": 610.11694,
+        "text": " so I want to fill any respective value by 10000"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 610.11694,
+        "end": 613.11694,
+        "text": " I am giving my own value, so this is a constant value"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 613.11694,
+        "end": 627.40546,
+        "text": " but the problem is that as soon as I gave 10000 value this 10000 value where I wanted in salary instead of 9 it got stuck there but it got it in the place of age this is a mess I didn want this in the place of age"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 627.40546,
+        "end": 630.40546,
+        "text": " I mean, are you out of your mind?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 630.40546,
+        "end": 634.72546,
+        "text": " 10,000 is a great number, you are not like this"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 634.72546,
+        "end": 643.72546,
+        "text": " so my point is that if I have to selectively keep a specific value in the column of nan values as a replace constant"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 643.72546,
+        "end": 644.72546,
+        "text": " then how will we do it?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 644.72546,
+        "end": 646.72546,
+        "text": " This is another problem statement."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 646.72546,
+        "end": 648.72546,
+        "text": " To do this, it is very simple."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 648.72546,
+        "end": 651.72546,
+        "text": " Here I have run the imputer on the entire data frame."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 651.72546,
+        "end": 652.72546,
+        "text": " Right."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 652.72546,
+        "end": 655.72546,
+        "text": " I gave the name of the column on the entire data frame."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 655.72546,
+        "end": 656.72546,
+        "text": " Right."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 656.72546,
+        "end": 660.72546,
+        "text": " Because of this, the resultant has kept 10,000 in both the columns."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 660.72546,
+        "end": 664.72546,
+        "text": " If you want to fill the value,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 664.72546,
+        "end": 666.72546,
+        "text": " it is limited to the salary,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 666.72546,
+        "end": 667.72546,
+        "text": " then no problem."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 667.72546,
+        "end": 671.72546,
+        "text": " Run your imputer transform on the salary column of the data frame."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 671.72546,
+        "end": 673.72546,
+        "text": " Give the name of the column only as salary column."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 673.72546,
+        "end": 676.72546,
+        "text": " you will get the name of the column in the data frame"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 676.72546,
+        "end": 679.72546,
+        "text": " only give the name of the salary column and only give the data of salary"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 679.72546,
+        "end": 683.72546,
+        "text": " in that case you will not get to see the impact on the age"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 683.72546,
+        "end": 685.72546,
+        "text": " this is also a way around that you can use"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 685.72546,
+        "end": 687.72546,
+        "text": " after that we will talk about KNN"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 687.72546,
+        "end": 689.72546,
+        "text": " if you see the KNN imputer where I told you"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 689.72546,
+        "end": 692.72546,
+        "text": " let's consider the value of K, I take 2"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 692.72546,
+        "end": 694.72546,
+        "text": " see here I have defined the value of K as 2"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 694.72546,
+        "end": 696.72546,
+        "text": " made a KNN imputer"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 696.72546,
+        "end": 698.72546,
+        "text": " same as we made a data frame of simple imputer"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 698.72546,
+        "end": 700.72546,
+        "text": " to show the resultant"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 700.72546,
+        "end": 702.72546,
+        "text": " like fit transform of KANN imputer,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 702.72546,
+        "end": 704.72546,
+        "text": " gave full data frame,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 704.72546,
+        "end": 706.72546,
+        "text": " gave the name of column also,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 706.72546,
+        "end": 708.72546,
+        "text": " and you can see how the result is looking after KANN imputer."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 708.72546,
+        "end": 710.72546,
+        "text": " 26.5"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 710.72546,
+        "end": 712.72546,
+        "text": " 26.5"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 712.72546,
+        "end": 714.72546,
+        "text": " Even though you might be thinking that"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 714.72546,
+        "end": 716.72546,
+        "text": " Sir, both the values 26.5, 26.5"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 716.72546,
+        "end": 718.72546,
+        "text": " this is global. No,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 718.72546,
+        "end": 720.72546,
+        "text": " this is not global, this is local only."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 720.72546,
+        "end": 722.72546,
+        "text": " Here,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 722.72546,
+        "end": 724.72546,
+        "text": " the thing is that both the values"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 724.72546,
+        "end": 726.72546,
+        "text": " are same."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 726.72546,
+        "end": 728.72546,
+        "text": " Let's do one thing,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 728.72546,
+        "end": 732.72546,
+        "text": " the logic that I told you earlier for 26.5 which we took as the average"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 732.72546,
+        "end": 734.72546,
+        "text": " means it will be in front of you here, see"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 734.72546,
+        "end": 737.72546,
+        "text": " this 26.5 which gives us the average, this mean"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 737.72546,
+        "end": 741.72546,
+        "text": " respectively for this NAN also apply the same process"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 741.72546,
+        "end": 744.72546,
+        "text": " and tell in the comment, yes or no"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 744.72546,
+        "end": 748.72546,
+        "text": " 26.5 applies the same strategy or not"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 748.72546,
+        "end": 751.72546,
+        "text": " answer, definitely tell in the comment"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 751.72546,
+        "end": 753.72546,
+        "text": " and actually the answer is the same"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 753.72546,
+        "end": 755.72546,
+        "text": " which you can see in front of you"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 755.72546,
+        "end": 757.72546,
+        "text": " and here sir, 51000 has come"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 757.72546,
+        "end": 760.72546,
+        "text": " How did this happen? How did this 51000 come?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 760.72546,
+        "end": 762.72546,
+        "text": " Explain this, it is very simple."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 762.72546,
+        "end": 763.72546,
+        "text": " Which is the big deal in this?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 763.72546,
+        "end": 766.72546,
+        "text": " See, here is NAND, so this is your record."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 766.72546,
+        "end": 770.72546,
+        "text": " In this, you have recorded NAND, so take it here, its second value that is 30."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 770.72546,
+        "end": 774.72546,
+        "text": " Now, the value of K around 30 is 2, that is, find two neighbors around 30."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 774.72546,
+        "end": 780.72546,
+        "text": " If I have to find two neighbors around 30, then let's say if I consider these two,"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 780.72546,
+        "end": 782.72546,
+        "text": " 50 and 52, if I consider."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 782.72546,
+        "end": 788.72546,
+        "text": " Now, if I consider 50 plus 52, then what comes out here?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 788.72546,
+        "end": 791.72546,
+        "text": " The answer is 2 and here 10."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 791.72546,
+        "end": 792.72546,
+        "text": " Is it equal?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 792.72546,
+        "end": 795.72546,
+        "text": " Something like this has come, brother, and I divide it by 2."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 795.72546,
+        "end": 796.72546,
+        "text": " So what comes?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 796.72546,
+        "end": 802.72546,
+        "text": " 2 x 1 is 2, 2 x 5 is 10, 2 x 1 is 2, so 51k."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 802.72546,
+        "end": 803.72546,
+        "text": " Did 51k come or not?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 803.72546,
+        "end": 804.72546,
+        "text": " Did the answer come or not?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 804.72546,
+        "end": 806.72546,
+        "text": " Hopefully, you are understanding this point."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 806.72546,
+        "end": 807.72546,
+        "text": " Is it equal or not?"
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 807.72546,
+        "end": 810.72546,
+        "text": " I took these two salaries as an average because I have considered the value of k as 2."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 810.72546,
+        "end": 814.22546,
+        "text": " and that's what the 51,000 salary you can see in front of you."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 814.22546,
+        "end": 822.22546,
+        "text": " So, hopefully, friends, you have understood how to handle the missing values of this SK Learn imputor."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 822.22546,
+        "end": 823.72546,
+        "text": " If you have understood, then like this video."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 823.72546,
+        "end": 825.72546,
+        "text": " If you have liked this video, then share it with your friends."
+    },
+    {
+        "number": "11",
+        "title": "Handling Missing Values",
+        "start": 825.72546,
+        "end": 827.72546,
+        "text": " Thanks a lot, friends, for watching this video."
+    }
+]

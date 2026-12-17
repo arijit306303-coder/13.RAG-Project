@@ -1,0 +1,1409 @@
+[
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 0,
+        "end": 2,
+        "text": " Hello and welcome friends to 5 minutes engineering"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 2,
+        "end": 4,
+        "text": " Today's video is going to be amazing"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 4,
+        "end": 6,
+        "text": " because in today's video"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 6,
+        "end": 8,
+        "text": " we will move ahead in the SQL learn series"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 8,
+        "end": 10,
+        "text": " and understand what is robust scalar"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 10,
+        "end": 12,
+        "text": " In pre-processing techniques"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 12,
+        "end": 14,
+        "text": " we have already discussed many techniques"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 14,
+        "end": 16,
+        "text": " but this is one more"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 16,
+        "end": 18,
+        "text": " unique and specific"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 18,
+        "end": 20,
+        "text": " problem targetting"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 20,
+        "end": 22,
+        "text": " pre-processing technique"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 22,
+        "end": 24,
+        "text": " that is robust scalar"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 24,
+        "end": 26,
+        "text": " it is robust to outliers"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 26,
+        "end": 28,
+        "text": " means when outliers are found in your data"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 28,
+        "end": 33,
+        "text": " and that's why your model is going to be trained in the future."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 33,
+        "end": 37,
+        "text": " It's decisions are going to be a little bit too much impact."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 37,
+        "end": 39,
+        "text": " I am going to explain with an example."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 39,
+        "end": 40,
+        "text": " Don't worry about it."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 40,
+        "end": 43,
+        "text": " And with proper code, I am going to show you visually all these things."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 43,
+        "end": 50,
+        "text": " How robust scalars absorb the impact of outliers and make its impact very minimalistic."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 50,
+        "end": 53,
+        "text": " Before after effect, I am going to show you all this."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 53,
+        "end": 56,
+        "text": " Before that, let's talk about outliers."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 56,
+        "end": 58,
+        "text": " So, let's come to the board."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 58,
+        "end": 62,
+        "text": " This is your respective formulation which follows the robust scalar."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 62,
+        "end": 65,
+        "text": " It is obvious that everything is in the world of your data."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 65,
+        "end": 67,
+        "text": " This is the world of mathematics actually."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 67,
+        "end": 70,
+        "text": " There are all the mathematics funds and formulas behind it."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 70,
+        "end": 71,
+        "text": " Now, how they are applied?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 71,
+        "end": 73,
+        "text": " We will tell that in one series."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 73,
+        "end": 76,
+        "text": " But first, let's know about outliers."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 76,
+        "end": 77,
+        "text": " Mostly, you must be knowing."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 77,
+        "end": 79,
+        "text": " If you don't know, then listen."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 79,
+        "end": 84,
+        "text": " Outliers means some extreme cases, some extreme data."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 84,
+        "end": 87.5,
+        "text": " Let's say I have a class here."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 87.5,
+        "end": 89.5,
+        "text": " How many students are there? 100 students."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 89.5,
+        "end": 90.7,
+        "text": " Now, do you know what happened?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 90.7,
+        "end": 96.7,
+        "text": " Majority of students, i.e. almost 96 students in my class,"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 96.7,
+        "end": 102.5,
+        "text": " their score is between 40 and 60."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 102.5,
+        "end": 105,
+        "text": " I took their exam."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 105,
+        "end": 107.5,
+        "text": " I took the exam of 100 students."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 107.5,
+        "end": 109.3,
+        "text": " And the paper was of 100 marks."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 109.3,
+        "end": 116.42,
+        "text": " So, out of 96 children, the marks are between 40 and 60."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 117.17999,
+        "end": 121.7,
+        "text": " But there are 2 children whose marks are 0, 0."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 122.259995,
+        "end": 126.35999,
+        "text": " And there are 2 children whose marks are 100, 100."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 127.579994,
+        "end": 129.51999,
+        "text": " This is extreme behavior."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 130.54,
+        "end": 130.86,
+        "text": " Is it correct?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 131.14,
+        "end": 133.22,
+        "text": " Means, this is your normal behavior."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 133.4,
+        "end": 135,
+        "text": " These are called normal data points."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 135.12,
+        "end": 136.09999,
+        "text": " Which are between 40 and 60."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 136.95999,
+        "end": 138.51999,
+        "text": " This is very extreme."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 138.52,
+        "end": 142.02,
+        "text": " that no one is above 60 and both are above 100"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 142.02,
+        "end": 143.02,
+        "text": " and this"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 143.02,
+        "end": 145.02,
+        "text": " who are 0 0"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 145.02,
+        "end": 146.02,
+        "text": " what did you do?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 146.02,
+        "end": 148.02,
+        "text": " why did you come to give the exam?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 148.02,
+        "end": 150.02,
+        "text": " your exam is coming to zero"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 150.02,
+        "end": 161.47502,
+        "text": " what is the problem and what are you doing that your 100 is ahead means when such unanswered questions come in the mind about any data point then that is your problem What is your problem And what are you doing that you have 100 Means when such unanswering questions come in the mind about any data point then it is your outlier It is your extreme data point"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 161.47502,
+        "end": 165.47502,
+        "text": " Because of this, your behavior gets a little disturbed."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 165.47502,
+        "end": 170.47502,
+        "text": " For example, let's say here my 98 data points are between 40 and 60."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 170.47502,
+        "end": 172.47502,
+        "text": " For now, forget it."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 172.47502,
+        "end": 176.47502,
+        "text": " 98 children whose marks are between 40 and 60 and 2 children whose marks are between"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 176.47502,
+        "end": 177.47502,
+        "text": " 100 and 100."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 177.47502,
+        "end": 186.19502,
+        "text": " If I take out their mean, between 40 and 60, which is 98 children, if I take out their mean, then around 50 will be there."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 186.19502,
+        "end": 188.53502,
+        "text": " Let's consider, around 50 will be there."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 188.53502,
+        "end": 192.11502,
+        "text": " So, he is telling me the average behavior of his class."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 192.11502,
+        "end": 194.97502,
+        "text": " Okay, your class's average behavior is 50."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 195.67502,
+        "end": 196.35503,
+        "text": " I am getting the point."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 196.85503,
+        "end": 200.35503,
+        "text": " According to this, teachers, faculties can take some improvement measures."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 200.35503,
+        "end": 209.35501,
+        "text": " But if I will take their average of all 100 students, then their average will be around 70."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 209.35501,
+        "end": 217.35501,
+        "text": " Because of just this 20's add-on in average, this 20's add-on is only because of these two students."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 217.35501,
+        "end": 223.35501,
+        "text": " Now if 70's average of the class is gone, that means the class is behaving well, then there is no need to pay attention to the children."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 223.35501,
+        "end": 225.35501,
+        "text": " There is no need to take extra class of the students."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 225.35501,
+        "end": 227.79501,
+        "text": " kids don't need to groom more"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 227.79501,
+        "end": 230.29501,
+        "text": " they will feel that 70 is good average"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 230.29501,
+        "end": 233.51501,
+        "text": " but this happened because of only 2 kids"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 233.51501,
+        "end": 235.29501,
+        "text": " other kids will suffer"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 235.29501,
+        "end": 236.89502,
+        "text": " this is the problem of outliers"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 236.89502,
+        "end": 243.09502,
+        "text": " I think you are able to understand the intensity of outliers"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 243.09502,
+        "end": 247.15503,
+        "text": " so let's see the formula of robust scalar"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 247.15503,
+        "end": 250.55502,
+        "text": " let's say I have a feature X"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 250.55502,
+        "end": 251.89502,
+        "text": " and it has some outliers"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 251.89502,
+        "end": 254.41501,
+        "text": " like we have taken some outliers here"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 254.41501,
+        "end": 258.415,
+        "text": " If you see 10, 11, 12, 13, 14, 15 and 100"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 258.415,
+        "end": 261.415,
+        "text": " It is equal, let's put it here in this way"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 261.415,
+        "end": 267.415,
+        "text": " Here is 10, 11, 12, 13, 14, 15 and 100"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 267.415,
+        "end": 269.415,
+        "text": " My God! This is a big jump"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 269.415,
+        "end": 271.415,
+        "text": " This was going on in a sequence"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 271.415,
+        "end": 273.415,
+        "text": " This is your outlier"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 273.415,
+        "end": 274.415,
+        "text": " This is your outlier"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 274.415,
+        "end": 275.415,
+        "text": " Are you understanding?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 275.415,
+        "end": 277.415,
+        "text": " So what is the work in this?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 277.415,
+        "end": 279.415,
+        "text": " How does the work happen?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 279.415,
+        "end": 281.415,
+        "text": " What are the considerations taken into account?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 281.41504,
+        "end": 284.53503,
+        "text": " So, there are some prerequisites which you should know from the beginning."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 284.53503,
+        "end": 287.41504,
+        "text": " Why do you know? Because I have already made videos on it."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 287.41504,
+        "end": 288.99503,
+        "text": " Like what is quartile?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 288.99503,
+        "end": 292.41504,
+        "text": " Because here, the robust scalar that we do,"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 292.41504,
+        "end": 296.49503,
+        "text": " is actually the use of these quartiles in this formulation."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 296.49503,
+        "end": 301.11502,
+        "text": " Let's say I take my first value which I have to do robust scale."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 301.11502,
+        "end": 303.91504,
+        "text": " So, here I have X. I have kept 10."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 303.91504,
+        "end": 316.95004,
+        "text": " What is this This is the median value Which we often call quartile number 2 So if you don know about quartiles then first of all know that our videos are ready in the Machine Learning playlist"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 316.95004,
+        "end": 321.95004,
+        "text": " so here your median, i.e. Quartile No. 2 of your data"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 321.95004,
+        "end": 324.95004,
+        "text": " comes and divided by Interquartile Range"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 324.95004,
+        "end": 326.95004,
+        "text": " now what do you mean by Interquartile Range?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 326.95004,
+        "end": 329.95004,
+        "text": " in this also, we have two quartiles that is Q3 and Q1"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 329.95004,
+        "end": 332.95004,
+        "text": " means if your data is like this"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 332.95004,
+        "end": 336.95004,
+        "text": " So, the median of your data distribution is Q2."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 336.95004,
+        "end": 339.95004,
+        "text": " Here, let's say, your Q1 is there."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 339.95004,
+        "end": 341.95004,
+        "text": " Here, your Q3 is there."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 341.95004,
+        "end": 346.95004,
+        "text": " And here, your minimum value, which is called Q0 by the minimum value of your data distribution."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 346.95004,
+        "end": 352.95004,
+        "text": " And here, the maximum value of your data distribution is called Q4."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 352.95004,
+        "end": 353.95004,
+        "text": " Are you getting the point?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 353.95004,
+        "end": 355.95004,
+        "text": " So, this is also 25 percentile."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 355.95004,
+        "end": 357.95004,
+        "text": " This becomes your 50 percentile."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 357.95004,
+        "end": 359.95004,
+        "text": " This becomes your 75 percentile."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 359.95004,
+        "end": 361.95004,
+        "text": " This becomes your 100 percentile."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 361.95004,
+        "end": 364.95004,
+        "text": " and this is the minimum value of your starting"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 364.95004,
+        "end": 367.95004,
+        "text": " so I have told you about quartile in this video"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 367.95004,
+        "end": 370.95004,
+        "text": " if you want to know more details then"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 370.95004,
+        "end": 373.95004,
+        "text": " the video is available in the ML playlist"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 373.95004,
+        "end": 376.95004,
+        "text": " so what is interquartile range? simply your Q3 and Q1 difference"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 376.95004,
+        "end": 379.95004,
+        "text": " this is the difference between 75 and 25 percentile"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 379.95004,
+        "end": 382.95004,
+        "text": " and I keep this value in the denominator"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 382.95004,
+        "end": 385.95004,
+        "text": " and then what is next? just put the formulation"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 385.95004,
+        "end": 388.95004,
+        "text": " put 10 here and calculate and you will get the scaled value"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 388.95004,
+        "end": 399.45004,
+        "text": " Similarly, for 11, 12, 13, 14, 15 and most importantly for 100, all your scaled values"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 399.45004,
+        "end": 400.45004,
+        "text": " will be displayed."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 400.45004,
+        "end": 404.95004,
+        "text": " Now, because of this, I am going to show you the result and visually how the impact is."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 404.95004,
+        "end": 409.95004,
+        "text": " You see yourself, see the difference here with 100 and the difference in the after you"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 409.95004,
+        "end": 412.95004,
+        "text": " will see, how much has reduced, how much impact has reduced."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 412.95004,
+        "end": 414.95004,
+        "text": " Let's understand it through code."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 414.95004,
+        "end": 418.95004,
+        "text": " First of all, I have taken the matplotlib because I want to show you some things visually"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 418.95004,
+        "end": 420.95004,
+        "text": " I have taken the numpy array because there are some arguments involved in it"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 420.95004,
+        "end": 422.95004,
+        "text": " because I want to make a numpy array"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 422.95004,
+        "end": 425.95004,
+        "text": " and I have also ordered the robust scalar from my scale and preprocessing"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 425.95004,
+        "end": 428.95004,
+        "text": " So, first of all, I have made a numpy array here"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 428.95004,
+        "end": 430.95004,
+        "text": " which you can see in front of you"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 430.95004,
+        "end": 432.95004,
+        "text": " 10, 11, 12, 13, 14, 15, 100"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 432.95004,
+        "end": 435.95004,
+        "text": " and here I have taken my data"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 435.95004,
+        "end": 437.95004,
+        "text": " and I have put the reshape as funda"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 437.95004,
+        "end": 441.95004,
+        "text": " so that the data which is visible in horizontal alignment"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 441.95004,
+        "end": 443.95004,
+        "text": " it will be reshaped and in vertical alignment"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 443.95004,
+        "end": 444.95004,
+        "text": " it will look like this"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 444.95004,
+        "end": 446.45004,
+        "text": " I am not saying anything from my mind"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 446.45004,
+        "end": 448.45004,
+        "text": " which is visually you can see with proof"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 448.45004,
+        "end": 449.45004,
+        "text": " ok"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 449.45004,
+        "end": 451.45004,
+        "text": " now the main topic comes in this"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 451.45004,
+        "end": 453.45004,
+        "text": " which you can visually see"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 453.45004,
+        "end": 454.45004,
+        "text": " that is"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 454.45004,
+        "end": 456.45004,
+        "text": " on this given data"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 456.45004,
+        "end": 458.45004,
+        "text": " I will fit transform this data"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 458.45004,
+        "end": 460.45004,
+        "text": " Robust scalar"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 460.45004,
+        "end": 473.42505,
+        "text": " Robust scalar you can do like this like you know you can do this step up it is not a big deal what you can do for example RS is the funda of my robust scalar and I will copy it and paste it here"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 473.42505,
+        "end": 478.60504,
+        "text": " after this if you take RS respectively, then also it is the same thing, it is the one and"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 478.60504,
+        "end": 483.42505,
+        "text": " the same thing, it was done directly, you can do it indirectly also, so here you have"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 483.42505,
+        "end": 489.42505,
+        "text": " RS and I have given the whole data to RS fit transform and your robust scalar is done,"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 489.42505,
+        "end": 492.18506,
+        "text": " Now, what has happened is, let's display it."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 492.18506,
+        "end": 495.98505,
+        "text": " I will define the figure size 12 by 5 through our matplot."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 495.98505,
+        "end": 497.98505,
+        "text": " I will take subplot that is 1, 3, 1."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 497.98505,
+        "end": 505.74506,
+        "text": " That means I have told here that your width, length and respectively number 1 or number"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 505.74506,
+        "end": 507.18506,
+        "text": " 2 visualization is in subplot."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 507.18506,
+        "end": 508.66504,
+        "text": " I have told that here."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 508.66504,
+        "end": 513.66504,
+        "text": " So, here this number 1 visualization will be of original data and your values will be"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 513.66504,
+        "end": 514.66504,
+        "text": " on y-label."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 514.66504,
+        "end": 521.025,
+        "text": " and number 2 visualization will be after effect of the robust scalar"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 521.025,
+        "end": 523.22504,
+        "text": " so this is showing 1 and 2"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 523.22504,
+        "end": 527.16504,
+        "text": " rest 1 and 3 are the length and width of the data"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 527.16504,
+        "end": 530.66504,
+        "text": " here I have to display scatter plot in my subplot"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 530.66504,
+        "end": 535.66504,
+        "text": " in which my data will be and how this data will be represented"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 535.66504,
+        "end": 537.86505,
+        "text": " see this is the original data in front of you"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 537.86505,
+        "end": 539.16504,
+        "text": " this was it"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 539.16504,
+        "end": 542.465,
+        "text": " 10, 11, 12, 13, 14, 15 and 100"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 542.465,
+        "end": 544.965,
+        "text": " So, you see the scale, the biggest difference is the scale."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 544.965,
+        "end": 548.7651,
+        "text": " And here I have put in my after effects, Robust Scaler."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 548.7651,
+        "end": 551.7651,
+        "text": " I have put the robust scale here and shown in green color."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 551.7651,
+        "end": 553.2651,
+        "text": " So, you see the difference in the scale."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 553.2651,
+        "end": 558.2651,
+        "text": " Here the scale was going up to 100 and here the scale has come down to 30."
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 558.2651,
+        "end": 559.965,
+        "text": " Is it equal or not?"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 559.965,
+        "end": 562.965,
+        "text": " When you compare the things,"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 562.965,
+        "end": 566.965,
+        "text": " and a very big number comes in front of you in comparison,"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 566.965,
+        "end": 569.965,
+        "text": " then the remaining numbers that you are seeing here,"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 569.965,
+        "end": 573.36505,
+        "text": " these are very negligible"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 573.36505,
+        "end": 575.36505,
+        "text": " they don't have much impact"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 575.36505,
+        "end": 578.965,
+        "text": " because it is getting overshadowed by the respectively outlier"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 578.965,
+        "end": 580.16504,
+        "text": " I have shown you this"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 580.16504,
+        "end": 583.16504,
+        "text": " but here it has reduced the overshadowing effect"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 583.16504,
+        "end": 586.7651,
+        "text": " you can see the figure of 100 is 30"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 586.7651,
+        "end": 589.16504,
+        "text": " and here the figure is 29"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 589.16504,
+        "end": 592.965,
+        "text": " and now all the other figures are revolving around 0"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 592.965,
+        "end": 597.36505,
+        "text": " which is a very good signature step for your given data distribution"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 597.36505,
+        "end": 600.36505,
+        "text": " then your major focus can be on this"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 600.36505,
+        "end": 604.36505,
+        "text": " and this after effect result is visible in robust scalar"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 604.36505,
+        "end": 606.36505,
+        "text": " so hopefully you have understood this matter"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 606.36505,
+        "end": 608.36505,
+        "text": " and also understood the formulation"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 608.36505,
+        "end": 610.36505,
+        "text": " which works behind the respectively scene"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 610.36505,
+        "end": 612.36505,
+        "text": " and how it works"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 612.36505,
+        "end": 613.36505,
+        "text": " and what are the outliers"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 613.36505,
+        "end": 615.36505,
+        "text": " I have explained all the details in this video"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 615.36505,
+        "end": 617.36505,
+        "text": " if you have understood then like the video"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 617.36505,
+        "end": 619.36505,
+        "text": " and share this video with all your friends"
+    },
+    {
+        "number": "9",
+        "title": "Robust Scaler and Outliers in Machine Learning",
+        "start": 619.36505,
+        "end": 621.36505,
+        "text": " thanks a lot friends for watching this video"
+    }
+]

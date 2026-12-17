@@ -1,0 +1,1402 @@
+[
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 0,
+        "end": 2,
+        "text": " Hello and welcome friends to 5 minutes engineering."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 2,
+        "end": 5,
+        "text": " Today's video is going to be very interesting."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 5,
+        "end": 9,
+        "text": " Because in today's video, we are going to move forward in our scikit-learn series."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 9,
+        "end": 12,
+        "text": " And we are going to understand by implementing some of its funds."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 12,
+        "end": 18,
+        "text": " Now you must be seeing this scene in front of you and you must be thinking that sir, we talked about moving forward a little."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 18,
+        "end": 22,
+        "text": " I think you have moved very much ahead."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 22,
+        "end": 25,
+        "text": " Where did this come from? How did we bring this screen on our system?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 25,
+        "end": 27,
+        "text": " So, let's go back a little bit."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 27,
+        "end": 30,
+        "text": " The file we created was created in this folder."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 30,
+        "end": 33,
+        "text": " Now, how will we get to see this respective interface?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 33,
+        "end": 35,
+        "text": " Because this interface is of Jupiter Notebook."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 35,
+        "end": 36,
+        "text": " Where will this come from?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 36,
+        "end": 41,
+        "text": " This will come on your Anaconda Navigator after clicking on the launch of Jupiter Notebook."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 41,
+        "end": 43,
+        "text": " But where will Anaconda Navigator come from?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 43,
+        "end": 47,
+        "text": " For that, you will have to go a little bit on this Download Now screen."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 47,
+        "end": 49,
+        "text": " But where will this screen come from?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 49,
+        "end": 51,
+        "text": " To download Anaconda Navigator."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 51,
+        "end": 53,
+        "text": " For this, you will have to go a little bit further."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 53,
+        "end": 57,
+        "text": " You will get the option of free download of the distribution here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 57,
+        "end": 60,
+        "text": " But how will you reach here? You will have to go a little further."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 60,
+        "end": 62,
+        "text": " Through the download now option, you will reach there."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 62,
+        "end": 66,
+        "text": " You will have to go a little further and start the story from the beginning."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 66,
+        "end": 70,
+        "text": " You have to search on Google, Anaconda Navigator Download."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 70,
+        "end": 72,
+        "text": " Because this is a very important thing. You have seen it."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 72,
+        "end": 77,
+        "text": " We are all going to run our code on this and understand it in a result-oriented manner."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 77,
+        "end": 81,
+        "text": " So click on the official first link of Anaconda Navigator."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 81,
+        "end": 83.64,
+        "text": " As I told you, click on the next step, Download."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 83.64,
+        "end": 85.4,
+        "text": " After that, you have to register."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 85.4,
+        "end": 89.1,
+        "text": " You can do it through mail, but for now, we will proceed with skip registration."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 89.1,
+        "end": 91.76,
+        "text": " Here you will see the option of Download Now."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 91.76,
+        "end": 96.14,
+        "text": " From here, whatever OS you have, you can simply download it here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 96.14,
+        "end": 98.8,
+        "text": " After downloading, you have to run the executable file."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 98.8,
+        "end": 100.8,
+        "text": " And just agree with the agreement."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 100.8,
+        "end": 103.5,
+        "text": " Next, next, next, next, next, next, next, finish."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 103.5,
+        "end": 108.4,
+        "text": " As you have installed some game software or application in your system till now."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 108.4,
+        "end": 113.52,
+        "text": " same manner this installation will be conducted and there is no rocket science in this"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 113.52,
+        "end": 118.479996,
+        "text": " once it is getting installed then this anaconda navigator will open in front of you"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 118.479996,
+        "end": 124.079994,
+        "text": " once it is open then you have to click on the launch page of jupiter notebook"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 124.079994,
+        "end": 127.84,
+        "text": " because we are going to use this and we are going to make our jupiter notebooks"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 127.84,
+        "end": 132,
+        "text": " and as soon as you click on it, this screen will open in front of you"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 132,
+        "end": 136.87999,
+        "text": " in this you have to click on simply new and click on python 3"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 136.87999,
+        "end": 139.41998,
+        "text": " your new Python file will open here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 139.41998,
+        "end": 141.54,
+        "text": " This is called respectively Excel."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 141.54,
+        "end": 145.12,
+        "text": " In which, let's say, I want to do a basic addition of 1 plus 2."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 145.12,
+        "end": 145.91998,
+        "text": " No, no, no, no, no."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 145.91998,
+        "end": 147.04,
+        "text": " What is 1 plus 2?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 147.04,
+        "end": 148.48,
+        "text": " 2 plus 3."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 148.48,
+        "end": 150.68,
+        "text": " Who understood why I did 2 plus 3?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 150.68,
+        "end": 152.84,
+        "text": " Because in the result, you will get 5, right?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 152.84,
+        "end": 154.27998,
+        "text": " Now how did you get this result?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 154.27998,
+        "end": 156.27998,
+        "text": " Here, when you write code in this cell,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 156.27998,
+        "end": 158.23999,
+        "text": " when you have to execute it,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 158.23999,
+        "end": 160.81999,
+        "text": " then here you can take the help of Shift Enter Keyboard"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 160.81999,
+        "end": 162.73999,
+        "text": " or directly run this command."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 162.73999,
+        "end": 164.37999,
+        "text": " Click here also."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 164.37999,
+        "end": 165.84,
+        "text": " Come on, let's run it again."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 165.84,
+        "end": 168.84,
+        "text": " You will get the result."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 168.84,
+        "end": 180.72862,
+        "text": " You don need to install Python externally It is so powerful and so good This is your tool we are going to use Now let come to our file which is in this folder"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 180.72862,
+        "end": 182.72862,
+        "text": " but this is an extra file."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 182.72862,
+        "end": 184.72862,
+        "text": " It is not needed."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 184.72862,
+        "end": 186.72862,
+        "text": " So let's leave it and"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 186.72862,
+        "end": 188.72862,
+        "text": " go to this file which is unwanted"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 188.72862,
+        "end": 190.72862,
+        "text": " which we have created just for demo purpose."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 190.72862,
+        "end": 192.72862,
+        "text": " Let's delete it."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 192.72862,
+        "end": 194.72862,
+        "text": " Now we come to our main file"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 194.72862,
+        "end": 196.72862,
+        "text": " i.e. scikit-learn 1"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 196.72862,
+        "end": 198.72862,
+        "text": " where I shared this command"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 198.72862,
+        "end": 200.72862,
+        "text": " I hope you remember this."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 200.72862,
+        "end": 205.72862,
+        "text": " First of all, install pip install scikit-learn."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 205.72862,
+        "end": 209.72862,
+        "text": " In the last video, I have shown you a view of this"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 209.72862,
+        "end": 214.72862,
+        "text": " that you can go to environment and see your scikit-learn in packages."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 214.72862,
+        "end": 215.72862,
+        "text": " That is installed or not."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 215.72862,
+        "end": 216.72862,
+        "text": " So, it is installed here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 216.72862,
+        "end": 219.72862,
+        "text": " If not, then you will see it in not installed."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 219.72862,
+        "end": 221.72862,
+        "text": " Let's say, this is your scikit-learn."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 221.72862,
+        "end": 225.72862,
+        "text": " By clicking on it, by applying, you can install it from here also."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 225.72862,
+        "end": 227.72862,
+        "text": " I have already told you all the options."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 227.72862,
+        "end": 232.72862,
+        "text": " I am just revising it once in front of you. Now what is the step ahead of it?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 232.72862,
+        "end": 237.72862,
+        "text": " We have done whatever installation was required, needed. Now after that we have to use it."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 237.72862,
+        "end": 243.72862,
+        "text": " But before using it, its bridge step is as I told you, import. What was the chronology?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 243.72862,
+        "end": 250.72862,
+        "text": " Install, import, use. Install, import, use. So install is done. Now import is necessary."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 250.72862,
+        "end": 256.72864,
+        "text": " So import askeleon because you may have many different files. You need different things in it."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 256.72864,
+        "end": 258.72864,
+        "text": " like we make different types of food,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 258.72864,
+        "end": 260.72864,
+        "text": " it needs different ingredients."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 260.72864,
+        "end": 262.72864,
+        "text": " So, first you have to give an order of ingredients,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 262.72864,
+        "end": 264.72864,
+        "text": " only then you can use it."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 264.72864,
+        "end": 266.72864,
+        "text": " So, you can say that you have to give an order."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 266.72864,
+        "end": 268.72864,
+        "text": " This is the order that you are giving."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 268.72864,
+        "end": 270.72864,
+        "text": " That this grocery stuff should come soon,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 270.72864,
+        "end": 272.72864,
+        "text": " so that I can use it and start making food."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 272.72864,
+        "end": 274.72864,
+        "text": " Now, if you have SKLearn,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 274.72864,
+        "end": 276.72864,
+        "text": " means here we have a way to introduce"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 276.72864,
+        "end": 278.72864,
+        "text": " scikit-learn to SKLearn."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 278.72864,
+        "end": 280.72864,
+        "text": " If I want to know its version,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 280.72864,
+        "end": 282.72864,
+        "text": " which one is installed,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 282.72864,
+        "end": 290.5686,
+        "text": " which one is installed, you can see sklearn.__version__print"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 290.5686,
+        "end": 298.98862,
+        "text": " So, you have 1.0.2 version which I am using here"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 298.98862,
+        "end": 303.68863,
+        "text": " You will do latest version or some other version or you will be watching this video after long time"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 303.68863,
+        "end": 306.86862,
+        "text": " Till then many versions will be there"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 306.86862,
+        "end": 315.86862,
+        "text": " Now, the most important thing which we are going to start from the beginning is the magical 5 step scikit learn workflow or ML pipeline."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 315.86862,
+        "end": 324.86862,
+        "text": " So, these are the 5 steps which we should know about. If you are studying ML, practically if you are studying through scikit learn, then you should know these things."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 324.86862,
+        "end": 329.86862,
+        "text": " Like, first of all, data. First, data should come in our hands. Then only we will have some work."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 329.86862,
+        "end": 334.86862,
+        "text": " So, first we will talk about loading our data set which we are going to see in today's session in great detail."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 334.86862,
+        "end": 337.86862,
+        "text": " Pre-process the data if required."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 337.86862,
+        "end": 342.86862,
+        "text": " If needed, there are different types of needs and different types of solutions,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 342.86862,
+        "end": 344.86862,
+        "text": " we will see that too."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 344.86862,
+        "end": 358.45724,
+        "text": " After that we have to do the traditional train test split After that we have many algorithms we will train them on that And after training here we will evaluate our model that how well it is performing and finally"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 358.45724,
+        "end": 361.45724,
+        "text": " we will get some predictions from it. So, this is the basic flow"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 361.45724,
+        "end": 364.45724,
+        "text": " which you should know. If you don't know, then you can find out here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 364.45724,
+        "end": 367.45724,
+        "text": " If you want to start from the beginning, then we should have the data set."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 367.45724,
+        "end": 370.45724,
+        "text": " So, to load, let's go to the SK Learn"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 370.45724,
+        "end": 373.45724,
+        "text": " there are many data sets. There are many data sets."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 373.45724,
+        "end": 383.45724,
+        "text": " From that I am reading carefully, from sklearn, means from sklearn, your data sets are there,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 383.45724,
+        "end": 389.45724,
+        "text": " import the iris data set. If you understand this technically, then I am talking about"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 389.45724,
+        "end": 395.45724,
+        "text": " loading this function from my module, I am talking about importing, whose name is loadiris."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 395.45724,
+        "end": 401.95724,
+        "text": " So, what it does is, the data set of your lovely, flowery iris flower, which is a very popular data set,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 401.95724,
+        "end": 405.95724,
+        "text": " which is widely used, we will use that data set too."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 405.95724,
+        "end": 409.45724,
+        "text": " So, the process has started to load that data set here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 409.45724,
+        "end": 411.95724,
+        "text": " And as soon as I call this function here,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 411.95724,
+        "end": 418.45724,
+        "text": " all the data in that iris data set, 150 records in it, and basically 5 columns,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 418.45724,
+        "end": 421.95724,
+        "text": " all that data gets dropped in this iris variable."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 421.95724,
+        "end": 427.15723,
+        "text": " We are going to work further through this name, Iris Variable."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 427.15723,
+        "end": 431.15723,
+        "text": " Let me show you what is captured in this variable."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 431.15723,
+        "end": 437.65723,
+        "text": " In this variable, you can see that my data is captured, which are my four numeric variables."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 437.65723,
+        "end": 441.45724,
+        "text": " For example, sepal length, sepal width, petal length, petal width."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 441.45724,
+        "end": 446.75726,
+        "text": " So, these sepal length, sepal width, petal length, petal width are my four numerical attributes."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 446.75726,
+        "end": 451.75726,
+        "text": " For every record, there are four numerical values."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 451.75726,
+        "end": 453.75723,
+        "text": " of these features."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 453.75723,
+        "end": 455.75723,
+        "text": " If you see below,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 455.75723,
+        "end": 457.75723,
+        "text": " the target variable,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 457.75723,
+        "end": 459.75723,
+        "text": " means the three flower species,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 459.75723,
+        "end": 461.75723,
+        "text": " setosa, versicolor,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 461.75723,
+        "end": 463.75723,
+        "text": " virginica,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 463.75723,
+        "end": 465.75723,
+        "text": " you can see their names too,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 465.75723,
+        "end": 467.75723,
+        "text": " setosa, versicolor, virginica,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 467.75723,
+        "end": 469.75723,
+        "text": " and it is in 50-50 distribution,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 469.75723,
+        "end": 471.75723,
+        "text": " first 50 sample setosa,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 471.75723,
+        "end": 473.75723,
+        "text": " then 50 sample versicolor,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 473.75723,
+        "end": 475.75723,
+        "text": " and last 50 sample virginica,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 475.75723,
+        "end": 477.75723,
+        "text": " this way our data is divided,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 477.75723,
+        "end": 479.75723,
+        "text": " so I am giving you information about some data,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 479.75726,
+        "end": 488.15723,
+        "text": " features of respective data like sepal length, centimeter, sepal width, petal length and petal width."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 488.15723,
+        "end": 495.65723,
+        "text": " You will get all the information from here. But we need this in data frame format only then we can deal with it easily."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 495.65723,
+        "end": 501.15723,
+        "text": " So if you want this in data frame then you will need your first friend here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 501.15723,
+        "end": 503.15723,
+        "text": " which I told you in the initial session,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 503.15723,
+        "end": 505.15723,
+        "text": " will be required for Pandas."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 505.15723,
+        "end": 508.15723,
+        "text": " So, here I will import my Pandas"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 508.15723,
+        "end": 511.15723,
+        "text": " and I will call it as operator"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 511.15723,
+        "end": 513.1572,
+        "text": " and call it PD."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 513.1572,
+        "end": 514.1572,
+        "text": " I have kept its pet name PD."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 514.1572,
+        "end": 516.1572,
+        "text": " Now, see the data frame through PD."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 516.1572,
+        "end": 519.1572,
+        "text": " Now, see this Pandas one shot is already made."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 519.1572,
+        "end": 522.1572,
+        "text": " In its one shot, I have mentioned"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 522.1572,
+        "end": 534.18585,
+        "text": " the entire horoscope of Pandas A to Z all the things in it So in case you are interested in understanding Pandas or if you want to understand what is going on then you must visit Pandas OneShot once"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 534.18585,
+        "end": 536.18585,
+        "text": " All the things are very easy there."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 536.18585,
+        "end": 537.18585,
+        "text": " I have delivered it to you."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 537.18585,
+        "end": 539.18585,
+        "text": " You must refer it once."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 539.18585,
+        "end": 540.18585,
+        "text": " I am not doing much in this."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 540.18585,
+        "end": 541.18585,
+        "text": " I will just tell you briefly."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 541.18585,
+        "end": 545.18585,
+        "text": " So, I am trying to make a data frame here with the help of Pandas."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 545.18585,
+        "end": 549.18585,
+        "text": " In which, data frame means a simple table in which data should be there."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 549.18585,
+        "end": 562.18585,
+        "text": " I provide data parameter of iris variable for forming data frame data."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 562.18585,
+        "end": 566.18585,
+        "text": " Column name is feature name of iris variable."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 566.18585,
+        "end": 571.18585,
+        "text": " Feature name is sepal length, sepal width, petal length, petal width."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 571.18585,
+        "end": 578.18585,
+        "text": " Target is 0, 1, 2."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 578.18585,
+        "end": 583.18585,
+        "text": " So, I will add the target values of iris as 0, 1, 2 in the same data frame df,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 583.18585,
+        "end": 586.18585,
+        "text": " creating a new column as target and adding it."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 586.18585,
+        "end": 589.18585,
+        "text": " And when I want to see my data frame,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 589.18585,
+        "end": 591.18585,
+        "text": " then head from front and tail from back."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 591.18585,
+        "end": 593.18585,
+        "text": " This is how you can see your data."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 593.18585,
+        "end": 595.18585,
+        "text": " So, as soon as my data frame df is created,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 595.18585,
+        "end": 597.18585,
+        "text": " I use the dot head method,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 597.18585,
+        "end": 602.18585,
+        "text": " so that I get to see the first 5 samples of my data frame respectively."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 602.18585,
+        "end": 605.18585,
+        "text": " So, you can see sepal length in cm, sepal width in cm,"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 605.18585,
+        "end": 607.18585,
+        "text": " petal length in cm, petal width in cm"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 607.18585,
+        "end": 611.68585,
+        "text": " and here your target variable is also here and first 5 samples are showing you."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 611.68585,
+        "end": 617.68585,
+        "text": " If you want to see the last 5 samples, then you can use your tail respectively here."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 617.68585,
+        "end": 619.68585,
+        "text": " And this is the tail that is in front of you."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 619.68585,
+        "end": 622.68585,
+        "text": " 145, 146, 147, 148, 149."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 622.68585,
+        "end": 626.68585,
+        "text": " You will get to see the last 5 samples of the program."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 626.68585,
+        "end": 633.68585,
+        "text": " Now, if you have a respective file in your system which is in CSV format"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 633.68585,
+        "end": 642.68585,
+        "text": " and we want to load it in our program and then pre-process, split, train the model."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 642.68585,
+        "end": 643.68585,
+        "text": " So how to do it?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 643.68585,
+        "end": 646.68585,
+        "text": " Because this was in SQL Learn, we have taken the dataset."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 646.68585,
+        "end": 648.68585,
+        "text": " If it is in our system, then from where will we take it?"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 648.68585,
+        "end": 650.68585,
+        "text": " So for that you have to see this command."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 650.68585,
+        "end": 651.68585,
+        "text": " Carefully observe this command."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 651.68585,
+        "end": 654.68585,
+        "text": " We have a CSV file on this path."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 654.68585,
+        "end": 662.68585,
+        "text": " I will mention all these details in read underscore CSV method with the help of Pandas, my friend."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 662.68585,
+        "end": 668.68585,
+        "text": " and I will take data in my dataset variable respectively in the format of a data frame."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 668.68585,
+        "end": 671.0259,
+        "text": " So, let's run it and get the dataset."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 671.0259,
+        "end": 674.32587,
+        "text": " So, see here the dataset has come in front of you, age, income, car."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 674.32587,
+        "end": 680.2258,
+        "text": " And this is our data, now we can proceed further and do pre-process, understanding, whatever we need to do."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 680.2258,
+        "end": 685.2258,
+        "text": " So, we have ordered from sklearn, also ordered from the system, loaded our dataset."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 685.2258,
+        "end": 690.1459,
+        "text": " Now, the further process will be seen in the next video, I will present it in great detail in front of you"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 690.1459,
+        "end": 694.94586,
+        "text": " how to preprocess it with the help of SKlearn."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 694.94586,
+        "end": 696.6459,
+        "text": " See you in the next video."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 696.6459,
+        "end": 698.8458,
+        "text": " Till then thanks for watching this video"
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 698.8458,
+        "end": 701.44586,
+        "text": " and do share this video with all your friends."
+    },
+    {
+        "number": "2",
+        "title": "Installation and Loading Dataset",
+        "start": 701.44586,
+        "end": 702.8458,
+        "text": " Thank you friends for watching this video."
+    }
+]

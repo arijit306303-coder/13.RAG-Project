@@ -1,0 +1,513 @@
+[
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 0,
+        "end": 25.039999,
+        "text": " Hello and welcome friends to 5 minutes engineering. Today's video is going to be really amazing friends because with today's video we will move forward in our SQL series and get information about a good pre-processing technique which looks like a very small, small, small life but brother what life it puts in some use cases which I am going to tell you about in the future video and that technique is called Binarizer."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 25.039999,
+        "end": 28.039999,
+        "text": " What is this Binarizer?"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 28.039999,
+        "end": 31.039999,
+        "text": " It is the same as the name."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 31.039999,
+        "end": 34.039997,
+        "text": " It is the same as the name."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 34.039997,
+        "end": 37.039997,
+        "text": " I am going to share all the steps with you."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 37.039997,
+        "end": 40.039997,
+        "text": " But before that, let's call it."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 40.039997,
+        "end": 43.039997,
+        "text": " This is the line through which you present."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 43.039997,
+        "end": 46.039997,
+        "text": " From this address, import the Binarizer class."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 46.039997,
+        "end": 49.039997,
+        "text": " You want to understand this in more detail."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 49.039997,
+        "end": 52.039997,
+        "text": " Assume that your sklearn is a big folder."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 52.039997,
+        "end": 54.039997,
+        "text": " It is a big package."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 54.039997,
+        "end": 56.039997,
+        "text": " In that, all the folders, all the packages,"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 56.039997,
+        "end": 58.039997,
+        "text": " pre-processing is present."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 58.039997,
+        "end": 60.039997,
+        "text": " And in that, your Binarizer class is hidden."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 60.039997,
+        "end": 62.039997,
+        "text": " Which I have called here,"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 62.039997,
+        "end": 64.03999,
+        "text": " imported here."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 64.03999,
+        "end": 66.03999,
+        "text": " Now I can use it here."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 66.03999,
+        "end": 68.03999,
+        "text": " So, I have ordered it from sklearn."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 68.03999,
+        "end": 70.03999,
+        "text": " And here, our NumPy matter has also come."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 70.03999,
+        "end": 80.75511,
+        "text": " Which I am going to call as np Now see why I took NumPy Because I had to define a numpy array Which numpy array is this This is two dimensional See here you can see two"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 80.75511,
+        "end": 85.75511,
+        "text": " square brackets left hand and right hand. If I tell you in simple language then you will"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 85.75511,
+        "end": 92.75511,
+        "text": " get to see 2D numpy array which is ideally defined. Now if you look at this array carefully."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 92.75511,
+        "end": 97.85511,
+        "text": " 13, 10, 21, 21, 2, 1, 3, 5, 5."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 97.915115,
+        "end": 98.87511,
+        "text": " This value is showing you."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 99.17511,
+        "end": 104.03511,
+        "text": " This is not a categorical type data."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 104.49511,
+        "end": 105.99511,
+        "text": " Means 0, 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 106.49511,
+        "end": 107.555115,
+        "text": " This is not such a matter."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 108.29511,
+        "end": 111.33511,
+        "text": " If it is 0, 1, then it is clear that there are some categories."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 111.81511,
+        "end": 114.53511,
+        "text": " In this, there is your binarized version."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 115.01511,
+        "end": 116.655106,
+        "text": " This can be used for binary classification."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 117.99511,
+        "end": 120.79511,
+        "text": " Means with such statement, there is no relation of this data."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 120.79511,
+        "end": 124.795105,
+        "text": " because this data is continuous in nature as used in regression."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 124.795105,
+        "end": 137.7951,
+        "text": " So, if this is your data and you have been told to perform classification, then what will you do?"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 137.7951,
+        "end": 142.7951,
+        "text": " If you have not been told, but the algorithm you want to use,"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 142.7951,
+        "end": 156.51022,
+        "text": " If you want to use it then such data cannot be operated Only data of 0 can be operated in it Only data of binary nature can be operated Then then what will you do I give an example of such an algorithm Bernoulli bias"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 156.51022,
+        "end": 160.51022,
+        "text": " Have you heard the name? If you haven't heard, then don't worry, you will hear its name in the next series."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 160.51022,
+        "end": 163.51022,
+        "text": " Bernoulli-Nave bias, this is a very good variant of the name."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 163.51022,
+        "end": 166.51022,
+        "text": " Which operates on binary data, Bernoulli."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 166.51022,
+        "end": 173.51022,
+        "text": " So if I go to apply this data on Bernoulli, then I will have a problem."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 173.51022,
+        "end": 177.51022,
+        "text": " I will be in trouble because it will not work, it will not operate."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 177.51022,
+        "end": 182.51022,
+        "text": " So, in such situations, in such cases, Binarizer helps that do one thing."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 182.51022,
+        "end": 184.51022,
+        "text": " Listen to me, first do one thing."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 184.51022,
+        "end": 190.51022,
+        "text": " You define your class Binarizer here with threshold 5."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 190.51022,
+        "end": 193.51022,
+        "text": " That means we give a threshold value here."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 193.51022,
+        "end": 195.51022,
+        "text": " 5 let's say in this case I have given."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 195.51022,
+        "end": 200.51022,
+        "text": " Now, the interesting thing is that what will your Binarizer's binary object do?"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 200.51022,
+        "end": 208.51022,
+        "text": " What it will try to do is that, all the values greater than 3 should be marked as 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 208.51022,
+        "end": 212.51022,
+        "text": " I don't care if it is 100, 200, 1000, 1 lakh, I don't care."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 212.51022,
+        "end": 215.51022,
+        "text": " It is above 5, that's the point of my interest."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 215.51022,
+        "end": 217.51022,
+        "text": " I will directly mark it as 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 217.51022,
+        "end": 236.26534,
+        "text": " And whatever value is less than or equal to 3 should I will directly mark it as 0 You don believe me the proof is in front you See I have made binary object here And I have passed this two dimensional array in transform method through binary"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 236.26534,
+        "end": 238.26534,
+        "text": " Now, it transforms the same as I told you earlier."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 238.26534,
+        "end": 242.26534,
+        "text": " It simply checks 13, if it is greater than 5, then do 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 242.26534,
+        "end": 244.26534,
+        "text": " 10, if it is greater than 5, then do 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 244.26534,
+        "end": 247.26534,
+        "text": " 21, if it is greater than 5, then do 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 247.26534,
+        "end": 249.26534,
+        "text": " 21, if it is greater than 5, then do 1."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 249.26534,
+        "end": 254.26534,
+        "text": " Rest of the 2, 1, 3 are less than 5, so make it 0, 0."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 254.26534,
+        "end": 258.26532,
+        "text": " And this 5 is equal to threshold, so make it 0 as well."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 258.26532,
+        "end": 259.26532,
+        "text": " Are you able to understand the point?"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 259.26532,
+        "end": 264.26532,
+        "text": " How does each value operate for greater than, equal to, less than?"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 264.26532,
+        "end": 267.26532,
+        "text": " Now your data is in proper binary format."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 267.26532,
+        "end": 274.26532,
+        "text": " Binary means that it carries two classes 0 and 1, 0 and 1 in simple language."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 274.26532,
+        "end": 277.26532,
+        "text": " Now if it is carrying, then such a Bernoulli name bias has happened."
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 277.26532,
+        "end": 282.26532,
+        "text": " or in cases where you have to classify the data"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 282.26532,
+        "end": 288.26532,
+        "text": " then this matter is transferred to you"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 288.26532,
+        "end": 290.26532,
+        "text": " so this was the whole thing of binarizer"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 290.26532,
+        "end": 291.26532,
+        "text": " which you have to understand"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 291.26532,
+        "end": 294.26532,
+        "text": " very simple techniques but very impactful techniques"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 294.26532,
+        "end": 296.26532,
+        "text": " in some cases which I have shared with you"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 296.26532,
+        "end": 298.26532,
+        "text": " hopefully you have understood this video"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 298.26532,
+        "end": 299.26532,
+        "text": " so please like this video"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 299.26532,
+        "end": 301.26532,
+        "text": " and share this video with your friends"
+    },
+    {
+        "number": "5",
+        "title": "Binarizer Preprocessing",
+        "start": 301.26532,
+        "end": 303.26532,
+        "text": " thanks a lot for watching this video"
+    }
+]

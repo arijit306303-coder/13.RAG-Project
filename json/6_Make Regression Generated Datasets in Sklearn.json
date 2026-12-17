@@ -1,0 +1,961 @@
+[
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 0,
+        "end": 3,
+        "text": " Hello and welcome friends to 5 minutes engineering"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 3,
+        "end": 6,
+        "text": " Today's video is going to be amazing"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 6,
+        "end": 9,
+        "text": " because in today's video I am going to solve a problem"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 9,
+        "end": 12,
+        "text": " the problem is that you don't have data"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 12,
+        "end": 15,
+        "text": " you don't have data, let's say you want to perform regression task"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 15,
+        "end": 18,
+        "text": " you want to train your models"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 18,
+        "end": 21,
+        "text": " then you want to evaluate them and then you want to use them in deployment code"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 21,
+        "end": 24,
+        "text": " but that will happen when you have data"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 24,
+        "end": 27,
+        "text": " you don't have task specific data"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 27,
+        "end": 37,
+        "text": " and you don't know from where we can get that data and then we can easily understand it as a beginner level and can implement it."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 37,
+        "end": 42,
+        "text": " So, you are an SQL learner, right? Why do you take tension? I have come to tell you in the next video of the SQL Learn series."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 42,
+        "end": 48,
+        "text": " Let's say we have a task of regression. Now see what is the speciality of regression task?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 48,
+        "end": 57,
+        "text": " The independent and dependent variables, if you are listening to these words for the first time, it means you have not seen my playlist of machine learning."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 57,
+        "end": 70,
+        "text": " Because in the playlist of machine learning, the videos that are already available above 100, in them all the fundamentals of machine learning are covered."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 70,
+        "end": 80,
+        "text": " with mathematical intuitions with real life relatable example and this is very beginner level terms which we have explained in the first cup"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 80,
+        "end": 90,
+        "text": " so here through our regression we are trying to decode this relationship between the independent and dependent variable"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 90,
+        "end": 96,
+        "text": " for example I denote independent variable with x and my dependent variable like y"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 96,
+        "end": 100,
+        "text": " So, my data should be like this,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 100,
+        "end": 101,
+        "text": " Let's say my dataset,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 101,
+        "end": 105,
+        "text": " In this, I have 1, 2, 3, 4,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 105,
+        "end": 109,
+        "text": " This is my target, which is dependent variable Y,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 109,
+        "end": 112,
+        "text": " And this funda is my X,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 112,
+        "end": 118,
+        "text": " This is your X0, this is your X1, this is your X2, this is your X3,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 118,
+        "end": 122,
+        "text": " So, total I have 4 independent features,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 122,
+        "end": 134.5747,
+        "text": " and here your dependent feature dependent attribute dependent variable whatever you want to say it is continuous in nature Continuous means it is not categorical type"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 134.5747,
+        "end": 137.5747,
+        "text": " yes, no, yes, yes, 0, 1, this is not happening."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 137.5747,
+        "end": 141.5747,
+        "text": " Here values like for example 5.5, 1, 2, 3,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 141.5747,
+        "end": 147.5747,
+        "text": " here you will get to see your continuous values in the dependent variable"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 147.5747,
+        "end": 151.5747,
+        "text": " and this data is very good and suitable for your regression task."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 151.5747,
+        "end": 160.0747,
+        "text": " So if you need this data then how will sklearn help you and what modifications you can do in this, what are your wishes, then let's go to our code for that."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 160.0747,
+        "end": 170.2747,
+        "text": " And here we have come to our code, the make regression matter is imported from sklearn itself, which is one of the generated dataset feature of the sklearn."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 170.2747,
+        "end": 182.2747,
+        "text": " means see how I am reading it from this address means sklearn it has a lot of data sets but I have to import generated data set feature make regression"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 182.2747,
+        "end": 191.27469,
+        "text": " you must be able to understand the work by name make regression means to make a data which will help me in the regression task and help me to implement it"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 191.27469,
+        "end": 198.27469,
+        "text": " so see make regression I called the function now what all things I mentioned I will explain you one by one see"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 198.27469,
+        "end": 201.1547,
+        "text": " n features equal to 1"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 201.1547,
+        "end": 203.6547,
+        "text": " means in return I will get x and y"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 203.6547,
+        "end": 205.3547,
+        "text": " which I have just shown you visually"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 205.3547,
+        "end": 207.0147,
+        "text": " in return this function tells me"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 207.0147,
+        "end": 208.1547,
+        "text": " what it gives"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 208.1547,
+        "end": 210.77469,
+        "text": " respectively what it provides and what it returns"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 210.77469,
+        "end": 213.3547,
+        "text": " independent and dependent variable feature data"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 213.3547,
+        "end": 215.0347,
+        "text": " so see I will get both of these"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 215.0347,
+        "end": 218.1547,
+        "text": " n features tells me how much x should be"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 218.1547,
+        "end": 224.3547,
+        "text": " means in that your x0, x1, x2, x3, x4, x5, x6, x7, x8, 9, 10, n"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 224.3547,
+        "end": 226.55469,
+        "text": " so it is trying to tell you here"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 226.55469,
+        "end": 230.55469,
+        "text": " How many independent variable features do you need?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 230.55469,
+        "end": 232.55469,
+        "text": " I said that I need only one."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 232.55469,
+        "end": 234.55469,
+        "text": " Let's say X naught."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 234.55469,
+        "end": 236.55469,
+        "text": " Let's start from zero."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 236.55469,
+        "end": 238.55469,
+        "text": " I need only one."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 238.55469,
+        "end": 240.55469,
+        "text": " How much noise do you need?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 240.55469,
+        "end": 242.55469,
+        "text": " There should be some disturbance in the data."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 242.55469,
+        "end": 244.55469,
+        "text": " You can introduce noise or increase or decrease."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 244.55469,
+        "end": 246.55469,
+        "text": " It is up to you."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 246.55469,
+        "end": 248.55469,
+        "text": " How many samples do you need?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 248.55469,
+        "end": 251.55469,
+        "text": " That means how many records do you want in that data set?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 251.55469,
+        "end": 264.1494,
+        "text": " 5000 10000 20000 30000 and say say it and implement it here no problem And we use random state for example you can see these values like I printed the"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 264.1494,
+        "end": 269.1494,
+        "text": " value of x, means my independent variable feature is the same, I mentioned 1 here, so"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 269.1494,
+        "end": 276.1494,
+        "text": " if you see in that, values are there like somewhat minus 1.037, minus 1.60184, 1.22,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 276.1494,
+        "end": 281.1494,
+        "text": " so now these numbers, you will get to see this every time on execution, these numbers,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 281.1494,
+        "end": 283.1494,
+        "text": " same numbers you will see every time on execution."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 283.1494,
+        "end": 285.1494,
+        "text": " You don't believe that because of random state"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 285.1494,
+        "end": 287.1494,
+        "text": " we get consistent order of our result."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 287.1494,
+        "end": 289.1494,
+        "text": " We need consistent"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 289.1494,
+        "end": 291.1494,
+        "text": " and maintained order of our result"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 291.1494,
+        "end": 293.1494,
+        "text": " on execution. So random state"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 293.1494,
+        "end": 295.1494,
+        "text": " helps you a lot."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 295.1494,
+        "end": 297.1494,
+        "text": " Watch this. It is going to be a fun story."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 297.1494,
+        "end": 299.1494,
+        "text": " I will run this statement again."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 299.1494,
+        "end": 301.1494,
+        "text": " And I will keep random state as 0."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 301.1494,
+        "end": 303.1494,
+        "text": " I have run it again."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 303.1494,
+        "end": 305.1494,
+        "text": " Now I will run my cell number 3"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 305.1494,
+        "end": 307.1494,
+        "text": " again and let's see"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 307.1494,
+        "end": 309.1494,
+        "text": " if we can see the same numbers."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 309.1494,
+        "end": 311.1494,
+        "text": " exactly the same"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 311.1494,
+        "end": 313.1494,
+        "text": " lets run it again"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 313.1494,
+        "end": 315.1494,
+        "text": " see the numbers are not changing"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 315.1494,
+        "end": 317.1494,
+        "text": " lets do it again"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 317.1494,
+        "end": 319.1494,
+        "text": " see one more time"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 319.1494,
+        "end": 321.1494,
+        "text": " once more"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 321.1494,
+        "end": 323.1494,
+        "text": " now let me remove it"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 323.1494,
+        "end": 325.1494,
+        "text": " now let me remove it"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 325.1494,
+        "end": 327.1494,
+        "text": " now let me run it"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 327.1494,
+        "end": 329.1494,
+        "text": " see the numbers"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 329.1494,
+        "end": 331.1494,
+        "text": " in x"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 331.1494,
+        "end": 333.1494,
+        "text": " changed"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 333.1494,
+        "end": 335.1494,
+        "text": " lets do it again"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 335.1494,
+        "end": 337.1494,
+        "text": " changed"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 337.1494,
+        "end": 341.3894,
+        "text": " I am not getting a particular x, every time I execute it, I am getting something different."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 341.3894,
+        "end": 346.3094,
+        "text": " Because of this, if you will apply random state, you will get only one value and again"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 346.3094,
+        "end": 349.7294,
+        "text": " you will get the same value, you can see it here."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 349.7294,
+        "end": 354.5294,
+        "text": " In random state, whatever number you will apply, a consistent order of the samples is"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 354.5294,
+        "end": 355.9694,
+        "text": " connected with it, of x and y."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 355.9694,
+        "end": 360.9094,
+        "text": " So, you will change the number, the combination will change, but after using random state,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 360.9094,
+        "end": 363.5294,
+        "text": " that combination will be consistent for that particular number."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 363.5294,
+        "end": 367.5294,
+        "text": " like you can take 0, 1, 2, 4, 5, 6 any number you can take"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 367.5294,
+        "end": 373.8294,
+        "text": " and according to that number your consistent order will be associated"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 373.8294,
+        "end": 374.8294,
+        "text": " it is simple thing"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 374.8294,
+        "end": 377.8294,
+        "text": " in similar way you can see the funda of y also"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 377.8294,
+        "end": 379.8294,
+        "text": " I have told you about y's continuous values in this way"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 379.8294,
+        "end": 392.72412,
+        "text": " so this is very specific and very good thing which I can see number wise now let see see it visually I have used matplotlib and generated scatterplot here I have provided x and y both"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 392.72412,
+        "end": 395.72412,
+        "text": " I have put x and y in x and y label."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 395.72412,
+        "end": 398.72412,
+        "text": " You can see the data looks good."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 398.72412,
+        "end": 401.72412,
+        "text": " Now I will make a linear regression model line."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 401.72412,
+        "end": 404.72412,
+        "text": " My model line will look so beautiful"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 404.72412,
+        "end": 407.72412,
+        "text": " from the middle of the data."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 407.72412,
+        "end": 410.72412,
+        "text": " I am going to show you this view also, so don't worry."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 410.72412,
+        "end": 416.72412,
+        "text": " But you are getting this kind of data view for your 5000 samples scattered in this particular manner."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 416.72412,
+        "end": 421.72412,
+        "text": " Now you might have a question in your mind, sir we don't want x0, we don't want only x0."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 421.72412,
+        "end": 425.72412,
+        "text": " We want x0 and x1, respectively we want two independent variables."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 425.72412,
+        "end": 427.72412,
+        "text": " We don't want one to work, we want two."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 427.72412,
+        "end": 429.72412,
+        "text": " So do two, what is the problem?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 429.72412,
+        "end": 432.72412,
+        "text": " Keep the rest same, if you don't want to change anything in the rest,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 432.72412,
+        "end": 434.72412,
+        "text": " then you do n features equal to 2."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 434.72412,
+        "end": 438.72412,
+        "text": " See, as soon as you set n features equal to 2, let's say I capture it in x1, y1 variable."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 438.72412,
+        "end": 442.72412,
+        "text": " I show x1, first if I show x, then see there was only one value, for one record."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 442.72412,
+        "end": 446.72412,
+        "text": " Now see, for one record, one, two, two values came. Why?"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 446.72412,
+        "end": 450.72412,
+        "text": " Because I took two features. So this is the value of your x0 column and this is the value of your x1 column."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 450.72412,
+        "end": 454.72412,
+        "text": " Even if you print y, you will not see much difference in this. If you make"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 454.72412,
+        "end": 458.72412,
+        "text": " regression n features equal to 4, if you make it 4, then actually"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 458.72412,
+        "end": 462.72412,
+        "text": " your n features parameter is impacting on x, not on y."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 462.72412,
+        "end": 468.0241,
+        "text": " No, as usual, the number of samples you will tell, the same values will come in the Y column."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 468.0241,
+        "end": 469.5241,
+        "text": " There is no big problem."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 469.5241,
+        "end": 472.92413,
+        "text": " N features tells you how many independent variable features you need."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 472.92413,
+        "end": 474.72412,
+        "text": " In this case, I said four, so you see."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 474.72412,
+        "end": 480.72412,
+        "text": " This is one column of X0, this is of X1, this is of X2 and this is of X3."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 480.72412,
+        "end": 484.72412,
+        "text": " You have data of four columns respectively under your X,"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 484.72412,
+        "end": 487.5241,
+        "text": " that is, four independent variable features are available with you."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 487.5241,
+        "end": 492.5241,
+        "text": " With this, you can mix and match all the combinations and generate different types of data."
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 492.5241,
+        "end": 498.9041,
+        "text": " and we can use it in our model training without any problem for regression specific task"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 498.9041,
+        "end": 500.4041,
+        "text": " so today's topic was till here"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 500.4041,
+        "end": 501.7041,
+        "text": " I think you must have understood this"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 501.7041,
+        "end": 503.2441,
+        "text": " if you have understood then"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 503.2441,
+        "end": 505.4641,
+        "text": " why you are not liking the video"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 505.4641,
+        "end": 509.00412,
+        "text": " please like the video and share the video"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 509.00412,
+        "end": 511.3241,
+        "text": " and thanks a lot friends for watching this video"
+    },
+    {
+        "number": "6",
+        "title": "Make Regression Generated Datasets in Sklearn",
+        "start": 511.3241,
+        "end": 514.2641,
+        "text": " don't forget to subscribe to our channel 5 minutes engineering"
+    }
+]

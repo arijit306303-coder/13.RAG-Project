@@ -1,0 +1,793 @@
+[
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 0,
+        "end": 2.76,
+        "text": " Hello and welcome friends to 5 minutes engineering."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 2.9399998,
+        "end": 5.6,
+        "text": " Today's video is going to be really amazing friends."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 6,
+        "end": 13.48,
+        "text": " Because with today's video, we are going to start the scikit learn series."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 13.799999,
+        "end": 17.98,
+        "text": " Till now friends, the matter of machine learning we have understood in great detail."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 18.3,
+        "end": 19.3,
+        "text": " We have understood through one shot."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 20.06,
+        "end": 21.58,
+        "text": " Along with that, its playlist is also made."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 21.98,
+        "end": 24.619999,
+        "text": " In which 120 plus videos are already available."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 24.619999,
+        "end": 30.619999,
+        "text": " So we made it a simple, desi, Bindas style game for many kids."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 30.619999,
+        "end": 33.62,
+        "text": " We understood it at the conceptual level."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 33.62,
+        "end": 38.62,
+        "text": " Along with that, we have understood the behind the math in the same playlist."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 38.62,
+        "end": 45.62,
+        "text": " Now let's move forward and start implementing the world of machine learning."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 45.62,
+        "end": 50.62,
+        "text": " And the person who is coming to support us is a pro player."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 50.62,
+        "end": 53.62,
+        "text": " Whose name is Psychic Learn."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 53.62,
+        "end": 57.62,
+        "text": " So, today I would like to share some of these things with you,"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 57.62,
+        "end": 61.62,
+        "text": " which will increase your enthusiasm to know more about it."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 61.62,
+        "end": 64.619995,
+        "text": " So, what is scikit-learn? As I told you,"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 64.619995,
+        "end": 69.619995,
+        "text": " if you think of it in simple language, then scikit-learn is like a magic toolbox."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 69.619995,
+        "end": 73.619995,
+        "text": " In which, brother, in this toolbox, there are full of tools"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 73.619995,
+        "end": 79.619995,
+        "text": " with the help of which you can teach your computers on the basis of data,"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 79.619995,
+        "end": 86.74,
+        "text": " learn kara sakte ho or kuch predictions, decisions, forecasting unse maang sakte ho."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 86.74,
+        "end": 91.299995,
+        "text": " Toji bas yahi likha hua hai ki aapka jo scikit-learn ek magic toolbox hai which is full of tools"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 91.299995,
+        "end": 99.34,
+        "text": " that help you teach computers how to learn from data and make some smart decisions, predictions"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 99.34,
+        "end": 114.032394,
+        "text": " and jaise ki bhaiye apne insan ki tarah jaise hum apne past experience se learn karte hain theek usi tarike se apna jo machine computer hai yaha pe apne data se seekhe ga or provide us with some results If we see our computer works in a very generic way very superb"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 114.032394,
+        "end": 120.032394,
+        "text": " It implements the generic tasks very well and keeps things in front of you."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 120.032394,
+        "end": 127.032394,
+        "text": " But when I am interested in a specific task which is based upon some specific data,"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 127.032394,
+        "end": 133.0324,
+        "text": " So here a big gap is created in the generic behavior and specific expectation."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 133.0324,
+        "end": 139.0324,
+        "text": " And to fill this gap, we have to train the machine on that data."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 139.0324,
+        "end": 142.0324,
+        "text": " It will have to learn something from that data."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 142.0324,
+        "end": 148.0324,
+        "text": " And the one who will help in learning this is our Messiah whose name is Psychic Learn."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 148.0324,
+        "end": 152.0324,
+        "text": " In this simple language, you have to understand the funda of Psychic Learn."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 152.0324,
+        "end": 156.0324,
+        "text": " If we look here, then Psychic Learn simplifies somewhere."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 156.0324,
+        "end": 165.0324,
+        "text": " your implementation of standard ML models regarding the classification task, regression, clustering, many more and also dimensionality reduction."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 165.0324,
+        "end": 172.0324,
+        "text": " Along with that, if you look at industry and academic wise, it is widely accepted and used."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 172.0324,
+        "end": 180.0324,
+        "text": " And if you see, it is trying to cover almost every classical ML algorithm which we have already seen in our playlist,"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 180.0324,
+        "end": 184.0324,
+        "text": " We have understood their concepts and mathematical intuitions."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 184.0324,
+        "end": 188.0324,
+        "text": " Now we just have to implement them here by using the scikit-learn."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 188.0324,
+        "end": 198.0324,
+        "text": " And here to implement, to use scikit-learn, first of all it is very important to install it."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 198.0324,
+        "end": 206.0324,
+        "text": " Look, understand the process chronology. First install is necessary, then import is necessary and then use is done."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 206.0324,
+        "end": 208.0324,
+        "text": " So install, import, use."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 208.0324,
+        "end": 219.06479,
+        "text": " You have to follow this chronology every time You have to keep it in your mind So first of all if you want it then what are the options we have So first simple option that we have is PIP"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 219.06479,
+        "end": 221.06479,
+        "text": " That means, you simply come here"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 221.06479,
+        "end": 223.06479,
+        "text": " and you can see the terminal."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 223.06479,
+        "end": 225.06479,
+        "text": " Come here in the terminal and"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 225.06479,
+        "end": 227.06479,
+        "text": " type the PIP install scikit-learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 227.06479,
+        "end": 229.06479,
+        "text": " here and"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 229.06479,
+        "end": 231.06479,
+        "text": " enter it. Your scikit-learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 231.06479,
+        "end": 233.06479,
+        "text": " will be installed in your system."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 233.06479,
+        "end": 235.06479,
+        "text": " This is one way. The second way is that if you are"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 235.06479,
+        "end": 237.06479,
+        "text": " using Anaconda, then"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 237.06479,
+        "end": 240.06479,
+        "text": " you can install conda install scikit learn in prompt"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 240.06479,
+        "end": 243.06479,
+        "text": " just pip instead of conda because you are using anaconda"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 243.06479,
+        "end": 246.06479,
+        "text": " that's the only thing you can do one more thing"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 246.06479,
+        "end": 249.06479,
+        "text": " if you have installed anaconda navigator"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 249.06479,
+        "end": 252.06479,
+        "text": " then if you open it and go to environment tab"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 252.06479,
+        "end": 255.06479,
+        "text": " and search in packages"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 255.06479,
+        "end": 258.0648,
+        "text": " scikit so you can see"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 258.0648,
+        "end": 261.0648,
+        "text": " scikit learn is already installed here"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 261.0648,
+        "end": 264.0648,
+        "text": " if you can't see scikit learn under installed in green tick"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 264.0648,
+        "end": 266.0648,
+        "text": " just tap here on not install"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 266.0648,
+        "end": 268.0648,
+        "text": " assume this is my scikit learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 268.0648,
+        "end": 270.0648,
+        "text": " which is not installed yet"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 270.0648,
+        "end": 272.0648,
+        "text": " just click on it and apply"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 272.0648,
+        "end": 274.0648,
+        "text": " and it will be installed for your environment"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 274.0648,
+        "end": 276.0648,
+        "text": " so this is also a third way"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 276.0648,
+        "end": 278.0648,
+        "text": " so with these few ways"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 278.0648,
+        "end": 280.0648,
+        "text": " you will ultimately"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 280.0648,
+        "end": 282.0648,
+        "text": " install scikit learn in your system"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 282.0648,
+        "end": 284.0648,
+        "text": " after that"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 284.0648,
+        "end": 286.0648,
+        "text": " what you have to do is"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 286.0648,
+        "end": 288.0648,
+        "text": " import scikit learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 288.0648,
+        "end": 290.0648,
+        "text": " and then use scikit learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 290.0648,
+        "end": 292.0648,
+        "text": " how will it be used"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 292.0648,
+        "end": 297.0648,
+        "text": " Now we will see the integration ecosystem of our scikit-learn."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 297.0648,
+        "end": 300.0648,
+        "text": " Who are the friends of our scikit-learn?"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 300.0648,
+        "end": 302.0648,
+        "text": " What is their group?"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 302.0648,
+        "end": 305.0648,
+        "text": " Who is trying to contribute?"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 305.0648,
+        "end": 307.0648,
+        "text": " Let's take some information about that."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 307.0648,
+        "end": 310.0648,
+        "text": " In our respective ecosystem integration,"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 310.0648,
+        "end": 316.0648,
+        "text": " the most supporting library friends of our scikit-learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 316.0648,
+        "end": 329.09717,
+        "text": " are friend numpy pandas matplotlib scipy This is the top 4 libraries that we use with scikit"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 329.09717,
+        "end": 334.09717,
+        "text": " Which helps us in different ways according to their specialization."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 334.09717,
+        "end": 337.09717,
+        "text": " For example, Numpy is an expert in Math."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 337.09717,
+        "end": 341.09717,
+        "text": " It helps you in Math. It is like a calculator."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 341.09717,
+        "end": 346.49716,
+        "text": " If we look at the technical example, then we have already dealt with matrices and arrays in NumPy."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 346.49716,
+        "end": 354.59717,
+        "text": " If we talk about Pandas, then they are very skilled in organizing, analyzing and manipulating your data."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 354.59717,
+        "end": 357.59717,
+        "text": " We saw the data frame series as an example in Pandas."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 357.59717,
+        "end": 360.59717,
+        "text": " Matplotlib is a very beautiful painter."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 360.59717,
+        "end": 362.59717,
+        "text": " He will draw a graph and chart for you."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 362.59717,
+        "end": 366.09717,
+        "text": " For example, line chart, bar chart, these are just two examples."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 366.09717,
+        "end": 369.59717,
+        "text": " There are many such examples that we can do through Matplotlib."
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 369.59717,
+        "end": 372.35718,
+        "text": " and with this we can understand our data"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 372.35718,
+        "end": 374.61716,
+        "text": " once we understand our data"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 374.61716,
+        "end": 378.53717,
+        "text": " then we can know which are those choices of ML algorithms"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 378.53717,
+        "end": 381.53717,
+        "text": " that we can use to train my data on"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 381.53717,
+        "end": 385.43716,
+        "text": " I think you are able to understand now how these 4 friends"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 385.43716,
+        "end": 387.43716,
+        "text": " together with their scikit-learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 387.43716,
+        "end": 389.35718,
+        "text": " throughout their ML world"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 389.35718,
+        "end": 392.65717,
+        "text": " how easily they are making it to implement"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 392.65717,
+        "end": 394.85718,
+        "text": " the scipy also has been funded in a way"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 394.85718,
+        "end": 397.55716,
+        "text": " your scientific functions, mathematical functions"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 397.55716,
+        "end": 400.75717,
+        "text": " some optimization related things, statistical functions"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 400.75717,
+        "end": 404.15717,
+        "text": " they help you a lot in that"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 404.15717,
+        "end": 406.75717,
+        "text": " and when these 5 are together"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 406.75717,
+        "end": 411.75717,
+        "text": " then the effortless doors of machine learning are opened"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 411.75717,
+        "end": 413.35718,
+        "text": " and now if the doors are opened"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 413.35718,
+        "end": 414.75717,
+        "text": " then let's see in the next video"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 414.75717,
+        "end": 416.15717,
+        "text": " by importing scikit-learn"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 416.15717,
+        "end": 418.55716,
+        "text": " what basic things we can do"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 418.55716,
+        "end": 421.35718,
+        "text": " and for now if you like this video"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 421.35718,
+        "end": 422.75717,
+        "text": " then like this video"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 422.75717,
+        "end": 424.95715,
+        "text": " and share this video with all your friends"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 424.95715,
+        "end": 426.55716,
+        "text": " see you in the next video"
+    },
+    {
+        "number": "1",
+        "title": "Scikit learn Introduction Video",
+        "start": 426.55716,
+        "end": 428.55716,
+        "text": " till then take care bye bye"
+    }
+]

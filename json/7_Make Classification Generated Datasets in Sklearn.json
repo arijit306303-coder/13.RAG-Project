@@ -1,0 +1,1227 @@
+[
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 0,
+        "end": 5,
+        "text": " Hello and welcome friends to 5 minutes engineering. Today's video is going to be really amazing."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 5,
+        "end": 10,
+        "text": " Because in today's video we will move ahead in our SKLearn series and understand the foundation of make classification."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 10,
+        "end": 15,
+        "text": " That is, in the last video we understood the matter of make regression."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 15,
+        "end": 21,
+        "text": " For regression specific task we generated our data, understood all its elements and parameters,"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 21,
+        "end": 29,
+        "text": " visually also saw the data. I feel like doing something like this today, but for classification specific task."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 29,
+        "end": 32.44,
+        "text": " classification regression which is done for classification"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 32.44,
+        "end": 36.6,
+        "text": " now obviously in this data set also there are independent and dependent variables"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 36.6,
+        "end": 42.44,
+        "text": " in this also I denoted the same nomenclature as X"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 42.44,
+        "end": 46.5,
+        "text": " and here I denoted the dependent as Y and the independent as X"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 46.5,
+        "end": 48.899998,
+        "text": " and here my data set respectively"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 48.899998,
+        "end": 52.5,
+        "text": " in this many of your for example this is my first column"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 52.5,
+        "end": 54.96,
+        "text": " under the independent variable X0"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 54.96,
+        "end": 56.16,
+        "text": " then X1"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 56.16,
+        "end": 57.34,
+        "text": " then X2"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 57.34,
+        "end": 58.44,
+        "text": " then X3"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 58.44,
+        "end": 60.44,
+        "text": " and let's say my y dependent variable"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 60.44,
+        "end": 64.06,
+        "text": " now the main and the most important thing about this dependent variable is"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 64.06,
+        "end": 70.979996,
+        "text": " that it is 0, 1, yes, no, pass, fail, win, lose"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 70.979996,
+        "end": 75.619995,
+        "text": " how much I will tell you, now you should understand that this is categorical data"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 75.619995,
+        "end": 80.259995,
+        "text": " you are understanding the thing, here we have seen c for continuous data in the regression case"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 80.259995,
+        "end": 83.2,
+        "text": " here we need c for categorical data"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 83.2,
+        "end": 86.759995,
+        "text": " only then we will be able to apply the classification funda on it"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 86.759995,
+        "end": 90.52,
+        "text": " then we can classify each sample respectively"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 90.52,
+        "end": 94.35999,
+        "text": " into class 1, 0, 2, whatever it is"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 94.35999,
+        "end": 98.35999,
+        "text": " so according to this we can predict which class label it belongs to"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 98.35999,
+        "end": 99.35999,
+        "text": " but that is another matter"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 99.35999,
+        "end": 102.159996,
+        "text": " first I should have the data suitable for that"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 102.159996,
+        "end": 103.56,
+        "text": " I should have it"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 103.56,
+        "end": 106.35999,
+        "text": " if it is there then I will use it"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 106.35999,
+        "end": 108.56,
+        "text": " and let's learn to bring that data"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 108.56,
+        "end": 113.35999,
+        "text": " by using the maker classification from sklearn itself"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 113.35999,
+        "end": 115.759995,
+        "text": " so let's go, the code is present in front of you"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 115.759995,
+        "end": 120.259995,
+        "text": " same funda, same address, from where we had ordered make regression."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 120.259995,
+        "end": 122.56,
+        "text": " Now, here we will order make classification."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 122.56,
+        "end": 126.759995,
+        "text": " Give us a data set specifically for classification task."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 126.759995,
+        "end": 129.76,
+        "text": " Now, we will work on the data given."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 129.76,
+        "end": 132.26,
+        "text": " So, okay, I use the method of make classification."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 132.26,
+        "end": 146.3023,
+        "text": " Now initially I have kept some selected parameters in front of you We will come further and explore that too But first understand this much selective n classes equal to 2 Means I want that you will give me your data in that there are two classes"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 146.3023,
+        "end": 150.3023,
+        "text": " Let's say 0 and 1, this is the default label that your classes give."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 150.3023,
+        "end": 154.3023,
+        "text": " So I will need two classes, both of them have label 0 and 1, something like this."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 154.3023,
+        "end": 158.3023,
+        "text": " How much x should you have, that is, how much number of features should be there?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 158.3023,
+        "end": 160.3023,
+        "text": " How much independent variable should be there? That is what it is asking."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 160.3023,
+        "end": 162.3023,
+        "text": " So let's say I want 5, I want 5."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 162.3023,
+        "end": 165.3023,
+        "text": " After that I said that how many samples are required?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 165.3023,
+        "end": 168.3023,
+        "text": " How many are these? 1,2,3,4,5,000"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 168.3023,
+        "end": 171.3023,
+        "text": " 50,000? Ok, you need so many samples"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 171.3023,
+        "end": 174.3023,
+        "text": " Ok, we will make 50,000 samples and give them in X and Y return"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 174.3023,
+        "end": 177.3023,
+        "text": " Right? So you will get X, independent variable"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 177.3023,
+        "end": 180.3023,
+        "text": " Y will be available, independent variable. How many total features do you have?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 180.3023,
+        "end": 183.3023,
+        "text": " 5, means you will get this kind of view"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 183.3023,
+        "end": 186.3023,
+        "text": " This is your first X0"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 186.3023,
+        "end": 189.3023,
+        "text": " This is second X1, this is third X2"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 189.3023,
+        "end": 192.8023,
+        "text": " this is 4th x3 and one more we have taken x4"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 192.8023,
+        "end": 197.1423,
+        "text": " so this is our 5th so we can denote them from 0, 1, 2, 3, 4"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 197.1423,
+        "end": 201.8023,
+        "text": " and in the same way I have tried to show it in matplotlib"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 201.8023,
+        "end": 203.8023,
+        "text": " you will see through matplotlib"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 203.8023,
+        "end": 206.8023,
+        "text": " so what I have put on x coordinate and y coordinate"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 206.8023,
+        "end": 210.3023,
+        "text": " I have put my data of x0 column on x coordinate"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 210.3023,
+        "end": 213.3023,
+        "text": " I have put data of x1 on y coordinate"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 213.3023,
+        "end": 215.3023,
+        "text": " means both columns x0 and x1"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 215.3023,
+        "end": 217.3023,
+        "text": " I have considered these two pairs for now"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 217.3023,
+        "end": 219.8023,
+        "text": " you can use any pair of these, it is up to you"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 219.8023,
+        "end": 222.5023,
+        "text": " I am just showing you by using X0 and X1"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 222.5023,
+        "end": 224.5023,
+        "text": " that when these two are plotted"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 224.5023,
+        "end": 226.5023,
+        "text": " on scatter plot XY plot"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 226.5023,
+        "end": 231.90231,
+        "text": " then brother, your different colors will represent different classes"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 231.90231,
+        "end": 235.10231,
+        "text": " because I have provided color parameter as Y"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 235.10231,
+        "end": 237.10231,
+        "text": " and Y will have only two values"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 237.10231,
+        "end": 239.10231,
+        "text": " because I have told here that I need only two classes"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 239.10231,
+        "end": 241.10231,
+        "text": " so when you will see those two values here"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 241.10231,
+        "end": 243.10231,
+        "text": " see two classes, see this way"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 243.10231,
+        "end": 245.10231,
+        "text": " this is the matter"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 245.10231,
+        "end": 246.10231,
+        "text": " something like this, see this"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 246.10231,
+        "end": 249.1023,
+        "text": " This is your label 0 and this is your label 1."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 249.1023,
+        "end": 253.1023,
+        "text": " So, this is the data of one class and this is the data of one class."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 253.1023,
+        "end": 257.1023,
+        "text": " This is the classification data in crystal clear form."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 257.1023,
+        "end": 260.1023,
+        "text": " You can see this is my data of x0."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 260.1023,
+        "end": 263.1023,
+        "text": " This is the data of first column of x0."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 263.1023,
+        "end": 268.1023,
+        "text": " This is the data of one column, this is the data of two column, this is the data of three column and this is the data of four column."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 268.1023,
+        "end": 273.1023,
+        "text": " If I show you the total in totality by combining x, then you will understand the logic completely."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 273.1023,
+        "end": 284.26462,
+        "text": " See this I printed x Now look carefully and understand this Understand this This is your x0 column this is your this carefully This is your x0 column x1 column x2 column x3 column"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 284.26462,
+        "end": 289.4046,
+        "text": " So see, my first value of x0 is this. Yes absolutely it is the first value of x0."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 289.4046,
+        "end": 293.1846,
+        "text": " Is this the first value of x1, Yes it is the first value of this column."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 293.1846,
+        "end": 296.6646,
+        "text": " Is this the first value of x2, Yes it is the first value of x2."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 296.6646,
+        "end": 301.1646,
+        "text": " Is this the first value of x3, that's right and similarly this is the first value of x4."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 301.1646,
+        "end": 308.1646,
+        "text": " This way, you can use X0, X1, X2, X3, X4, all the X's in front of you and these respectively"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 308.1646,
+        "end": 313.1646,
+        "text": " by using the fundo, you can generate different pairing through plot, XY plot, 2D plot and"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 313.1646,
+        "end": 318.1646,
+        "text": " you can see in between how is the interaction and respectively your color is, by providing"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 318.1646,
+        "end": 322.1646,
+        "text": " that parameter Y, you can see that when their interaction is going on, then respectively"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 322.1646,
+        "end": 328.1646,
+        "text": " how will the combination look like, how will the colors look like, how will your classes"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 328.1646,
+        "end": 332.9646,
+        "text": " behave when you are comparing between the two independent variables on xy plot"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 332.9646,
+        "end": 335.86462,
+        "text": " which I have done like this. As an exercise you can do like this."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 335.86462,
+        "end": 339.86462,
+        "text": " You can put 2 here and 3 here. So what you can put?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 339.86462,
+        "end": 343.1646,
+        "text": " I will show you by putting. Let's close the matter here."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 343.1646,
+        "end": 350.9646,
+        "text": " Take this. I have run it. Now I will take 1 here and take 2 here."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 350.9646,
+        "end": 353.36462,
+        "text": " So now I am showing between x1 and x2. See here."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 353.36462,
+        "end": 355.9646,
+        "text": " See here. The matter looks like this between x1 and x2."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 355.9646,
+        "end": 359.9646,
+        "text": " Let me show you between x2 and x3."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 359.9646,
+        "end": 362.9646,
+        "text": " This is the situation between x2 and x3."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 362.9646,
+        "end": 365.9646,
+        "text": " Now, let's take x3 and x4."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 365.9646,
+        "end": 367.9646,
+        "text": " This is x3 and x4."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 367.9646,
+        "end": 369.9646,
+        "text": " This is the situation between x3 and x4."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 369.9646,
+        "end": 371.9646,
+        "text": " Why is there a different view every time?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 371.9646,
+        "end": 376.9646,
+        "text": " Because you have plotted here considering different independent variables respectively."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 376.9646,
+        "end": 378.9646,
+        "text": " So, the situation looks a little different."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 378.9646,
+        "end": 380.9646,
+        "text": " The xy coordinates are different."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 380.9646,
+        "end": 382.9646,
+        "text": " The positions are different."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 382.9646,
+        "end": 386.54462,
+        "text": " and the rest of the colors are given to the respective data points"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 386.54462,
+        "end": 387.7246,
+        "text": " which will be 0 and 1"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 387.7246,
+        "end": 390.9046,
+        "text": " so this is the reason why you have to understand this fund in this way"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 390.9046,
+        "end": 392.1046,
+        "text": " now let's move a little further"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 392.1046,
+        "end": 397.36462,
+        "text": " Sir, we don't need 2 classes, we need more classes, we need 3 classes"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 397.36462,
+        "end": 398.80463,
+        "text": " so what will we have to do?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 398.80463,
+        "end": 401.5246,
+        "text": " so it's very simple, no problem, just apply the make classification"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 401.5246,
+        "end": 402.8446,
+        "text": " let's say you want how many samples?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 402.8446,
+        "end": 404.06464,
+        "text": " you want 50-60 samples"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 404.06464,
+        "end": 406.70462,
+        "text": " and here let's say you want to consider 5 features only"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 406.70462,
+        "end": 407.80463,
+        "text": " you don't want to change that"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 407.80463,
+        "end": 411.26462,
+        "text": " and here I have taken n classes equal to 3"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 411.26462,
+        "end": 423.36694,
+        "text": " I have taken the number of classes as 0 1 2 I have taken 3 classes in this way You can see the generated Y is 0 1 2 3 classes are generated with the label 0 1 2 something like this take 3 See in the generated y you can see 0 1 2 3 classes are generated with label 0 1 2 What is this N 3"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 423.90695,
+        "end": 424.76694,
+        "text": " What is this parameter?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 424.88696,
+        "end": 425.70694,
+        "text": " We understood this, sir."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 425.92694,
+        "end": 428.60696,
+        "text": " You cleared this random state 0 in the regression case."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 429.38696,
+        "end": 431.12695,
+        "text": " It is not such a big thing."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 431.52695,
+        "end": 432.62695,
+        "text": " We understood that."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 432.82697,
+        "end": 434.02695,
+        "text": " But understand this."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 434.28696,
+        "end": 435.90695,
+        "text": " What is N-informative equal to 3?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 436.52695,
+        "end": 437.38696,
+        "text": " This is something new."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 437.38696,
+        "end": 438.28696,
+        "text": " This was not even in the regression."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 439.68695,
+        "end": 441.88696,
+        "text": " N-informative equal to 3 means"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 441.88696,
+        "end": 444.88696,
+        "text": " that how many of your features are informative."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 444.88696,
+        "end": 447.88696,
+        "text": " So I said 3."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 447.88696,
+        "end": 450.88696,
+        "text": " Means your total independent variable features"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 450.88696,
+        "end": 453.88696,
+        "text": " 5, how many of them actually"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 453.88696,
+        "end": 456.88696,
+        "text": " care to directly affect"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 456.88696,
+        "end": 459.88696,
+        "text": " or impact the dependent variable."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 459.88696,
+        "end": 462.88696,
+        "text": " This is informative nature."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 462.88696,
+        "end": 465.88696,
+        "text": " So here I have made it clear that my 5 features"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 465.88696,
+        "end": 468.88696,
+        "text": " in totality under independent variables"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 468.88696,
+        "end": 475.88696,
+        "text": " So, these three are very informative and they are creating a very good crystal clear impact on my dependent variable."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 475.88696,
+        "end": 478.88696,
+        "text": " And this is the meaning of an informative parameter."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 478.88696,
+        "end": 481.88696,
+        "text": " And this value obviously you cannot take more than n features."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 481.88696,
+        "end": 484.88696,
+        "text": " Because how much more informative can be than total."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 484.88696,
+        "end": 487.88696,
+        "text": " What is given will be something good or something bad."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 487.88696,
+        "end": 488.88696,
+        "text": " Is it right or not?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 488.88696,
+        "end": 490.88696,
+        "text": " How can it be more good than that?"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 490.88696,
+        "end": 494.88696,
+        "text": " If you have like let's say 10 biscuits in the packet of biscuits."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 494.88696,
+        "end": 499.38696,
+        "text": " So you won't say that 20 biscuits are very good."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 499.52695,
+        "end": 500.42694,
+        "text": " There are only 10."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 500.96695,
+        "end": 502.96695,
+        "text": " So how are you liking 20? There are only 10."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 503.24695,
+        "end": 504.70694,
+        "text": " Exactly that's what I am trying to say."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 504.94696,
+        "end": 506.82697,
+        "text": " If there are 5, then 3 of them are good."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 507.44696,
+        "end": 508.54694,
+        "text": " Good means informative."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 508.80695,
+        "end": 512.2269,
+        "text": " Informative means directly creating a lot of impact on dependent variable."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 512.5869,
+        "end": 514.74695,
+        "text": " If you run this matter, then you will get this data."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 515.3469,
+        "end": 519.26697,
+        "text": " If I put a juggal bandi between 0 and x1 and show the color, then you will see 3 colors."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 519.60693,
+        "end": 521.88696,
+        "text": " Why? Because now I have 3 classes."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 522.0869,
+        "end": 522.9669,
+        "text": " How many are there? 3 classes."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 523.24695,
+        "end": 524.16693,
+        "text": " Assume I want to move further."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 524.16693,
+        "end": 526.16693,
+        "text": " I want 4 classes."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 526.16693,
+        "end": 528.16693,
+        "text": " I have added 4 classes."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 528.16693,
+        "end": 530.16693,
+        "text": " Rest of the same."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 530.16693,
+        "end": 532.16693,
+        "text": " I have added 4 classes."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 532.16693,
+        "end": 534.16693,
+        "text": " Now you can see 4 classes."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 534.16693,
+        "end": 536.16693,
+        "text": " 1,2,3,4"
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 536.16693,
+        "end": 538.16693,
+        "text": " You can see this."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 538.16693,
+        "end": 540.16693,
+        "text": " I am not counting the color."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 540.16693,
+        "end": 542.16693,
+        "text": " Color will make you understand the matter."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 542.16693,
+        "end": 544.16693,
+        "text": " Color is given in Y."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 544.16693,
+        "end": 546.16693,
+        "text": " 4 classes in Y."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 546.16693,
+        "end": 548.16693,
+        "text": " 4 classes verified."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 548.16693,
+        "end": 550.16693,
+        "text": " LHS equal to RHS."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 550.16693,
+        "end": 552.16693,
+        "text": " Matter clear."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 552.16693,
+        "end": 555.16693,
+        "text": " So like this video and share this video with your friends."
+    },
+    {
+        "number": "7",
+        "title": "Make Classification Generated Datasets in Sklearn",
+        "start": 555.16693,
+        "end": 557.16693,
+        "text": " Thanks a lot friends for watching this video."
+    }
+]

@@ -1,0 +1,639 @@
+[
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 0,
+        "end": 8,
+        "text": " Hello and welcome friends to 5 minutes engineering. Today's video is going to be really amazing friends because today with this video we will see a little bit in the series of its learn."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 8,
+        "end": 20,
+        "text": " We will see another good impactful pre-processing technique in which you can scale your feature, you can scale its values ​​in the range of 0 and 1 including 0 and 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 20,
+        "end": 24.72,
+        "text": " If you want to normalize something in this way, then for you, there is a normalization"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 24.72,
+        "end": 31.34,
+        "text": " pre-processing technique in this video using Meanmax Scalar, which is provided by, sponsored"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 31.34,
+        "end": 32.34,
+        "text": " by, SKlearn."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 32.34,
+        "end": 38.96,
+        "text": " You can see the address, from SKlearn pre-processing, I have got the funda of Meanmax Scalar."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 38.96,
+        "end": 40.96,
+        "text": " Now, what does it do?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 40.96,
+        "end": 42.399998,
+        "text": " And what does it do?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 42.399998,
+        "end": 43.82,
+        "text": " How does it do it?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 43.82,
+        "end": 48.62,
+        "text": " To understand this, this much code and my explanation and some visualization will be"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 48.62,
+        "end": 49.62,
+        "text": " enough."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 49.62,
+        "end": 57.62,
+        "text": " Nampa Pandas is also ordered. Here if you see carefully, through Pandas, I have made a data frame in which my column 1 and column 2,"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 57.62,
+        "end": 64.619995,
+        "text": " there will be data of two columns, in which you can see 1, 2, 3, 4, 5. First, I will show you the data in this way."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 64.619995,
+        "end": 77.619995,
+        "text": " Here I will display you DF. This is your respectively data frame, C1, C2, in which data is 1, 2, 3, 4, 5 in C1 and data is 2, 4, 6, 8, 10 in C2."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 77.619995,
+        "end": 91.03301,
+        "text": " You can see the data in this way Okay so my data frame is ready Now I will apply meanmax scalar on it Let say I took M and through M I call fit transform method and pass the entire data frame"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 91.03301,
+        "end": 96.03301,
+        "text": " And my scaled data will be present in the form of MM in front of me."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 96.03301,
+        "end": 100.03301,
+        "text": " But how did this data come in the 0 and 1 range?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 100.03301,
+        "end": 102.03301,
+        "text": " What are the mathematics behind this?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 102.03301,
+        "end": 105.03301,
+        "text": " Let me explain this to you with formulation."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 105.03301,
+        "end": 109.31301,
+        "text": " Here, let's consider x dash."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 109.37302,
+        "end": 110.293015,
+        "text": " This is a little big."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 110.67301,
+        "end": 112.37302,
+        "text": " Its weight has become very small."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 112.81301,
+        "end": 113.81301,
+        "text": " Now, you will see."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 114.933014,
+        "end": 117.03301,
+        "text": " Let's consider x dash."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 117.513016,
+        "end": 119.25301,
+        "text": " This means my scaled x value."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 120.53301,
+        "end": 126.03301,
+        "text": " Equal to x minus x minimum."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 126.23302,
+        "end": 126.83301,
+        "text": " What is this?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 126.83301,
+        "end": 139.673,
+        "text": " your minimum divided by x max minus x minimum. This is your formula which is followed and"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 139.673,
+        "end": 143.953,
+        "text": " that is why its name is mean max scalar. So, with the help of mean max values, you are"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 143.953,
+        "end": 150.07301,
+        "text": " going to scale your respective feature x values and convert them into x dash. Let's say we"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 150.07301,
+        "end": 157.07301,
+        "text": " So, if we take one x which is C1, what is its value? 1, 2, 3, 4, 5. Exactly this is the value."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 157.07301,
+        "end": 173.06602,
+        "text": " And what is the second one It has 2 multiple 2 4 6 8 10 If you understand this then you will understand C2 also There is no problem Here let say I take my first value of 1 So here your value of x is 1 We have to scale this Minus what is the minimum value of this feature"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 173.06602,
+        "end": 175.06602,
+        "text": " That too is 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 175.06602,
+        "end": 177.06602,
+        "text": " Is it right? Minimum is 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 177.06602,
+        "end": 179.06602,
+        "text": " What is the maximum? 5."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 179.06602,
+        "end": 181.06602,
+        "text": " Minus, what is the minimum? 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 181.06602,
+        "end": 183.06602,
+        "text": " How much will this be? 0 by."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 183.06602,
+        "end": 185.06602,
+        "text": " So, leave the matter. Your answer is 0."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 185.06602,
+        "end": 187.06602,
+        "text": " So, this value is 0."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 187.06602,
+        "end": 189.06602,
+        "text": " Now, let's say I keep 2 in this place."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 189.06602,
+        "end": 191.06602,
+        "text": " Let's take the next value. 2."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 191.06602,
+        "end": 193.82602,
+        "text": " So, 2 minus 1, here 0 will not remain."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 193.82602,
+        "end": 195.50603,
+        "text": " So, 2 minus 1 is 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 195.50603,
+        "end": 198.26602,
+        "text": " After that, 5 minus 1 is 4."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 198.26602,
+        "end": 199.84602,
+        "text": " So, this will be 1 by 4."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 199.84602,
+        "end": 201.34602,
+        "text": " That means, this value comes to you."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 201.34602,
+        "end": 205.26602,
+        "text": " If you want to write in 0.25 decimal, then 1 by 4 will also work."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 205.26602,
+        "end": 209.38602,
+        "text": " There the answer is 0.25, so I am writing in that way so that you can relate."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 209.38602,
+        "end": 211.94603,
+        "text": " After that, let's take the next value, 3."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 211.94603,
+        "end": 214.18602,
+        "text": " So, 3 minus 1 is 2."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 214.18602,
+        "end": 216.50603,
+        "text": " Rest, here also the respective case will remain 4."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 216.50603,
+        "end": 219.38602,
+        "text": " So, 2 by 4 is 1 by 2."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 219.38602,
+        "end": 222.86603,
+        "text": " Here the answer is 0.5."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 222.86603,
+        "end": 224.86603,
+        "text": " Similarly, let's take 4."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 224.86603,
+        "end": 226.86603,
+        "text": " 4 minus 1 is 3."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 226.86603,
+        "end": 230.36603,
+        "text": " 3 by 4 is 0.75."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 230.36603,
+        "end": 233.36603,
+        "text": " I write 0.75 here."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 233.36603,
+        "end": 235.36603,
+        "text": " Finally, we take 5."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 235.36603,
+        "end": 238.62602,
+        "text": " We need the scaled value of x dash."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 238.62602,
+        "end": 241.70602,
+        "text": " 5 minus 1 is 4."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 241.70602,
+        "end": 244.20602,
+        "text": " Divided by 5 minus 1 is 4."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 244.20602,
+        "end": 246.60602,
+        "text": " 4 by 4 is 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 246.60602,
+        "end": 257.09906,
+        "text": " Here all your scaled values are displayed Formulation is known How this work is done How values are put up How answer is given And finally how that answer is placed up Everything is in front of you"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 257.09906,
+        "end": 259.09906,
+        "text": " Exactly this answer"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 259.09906,
+        "end": 261.09906,
+        "text": " you can see. 0,"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 261.09906,
+        "end": 263.09906,
+        "text": " 0.25, 0.5, 0.75"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 263.09906,
+        "end": 265.09906,
+        "text": " and 1. And this same"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 265.09906,
+        "end": 267.09906,
+        "text": " nature. You can do this exercise. Although"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 267.09906,
+        "end": 269.09906,
+        "text": " it is not that difficult. Minimum value will be 2."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 269.09906,
+        "end": 271.09906,
+        "text": " Maximum value will be 10. Keep doing."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 271.09906,
+        "end": 273.09906,
+        "text": " Respectively 2 minus 2"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 273.09906,
+        "end": 275.09906,
+        "text": " divide by 10 minus 2. This is for the first value."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 275.09906,
+        "end": 283.49905,
+        "text": " then 4-2 divided by 10-2, then 6-2 divided by 10-2, 8-2 divided by 10-2, 10-2 divided by 10-2,"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 283.49905,
+        "end": 287.49905,
+        "text": " you got the value or not? 0.25, 0.5, 0.75, 1."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 287.49905,
+        "end": 291.99905,
+        "text": " In this way, if you want to perform your normalization, this technique,"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 291.99905,
+        "end": 295.99905,
+        "text": " in the range of 0 and 1 respectively, including 0 and 1, no one tells this,"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 295.99905,
+        "end": 301.79904,
+        "text": " but look carefully, in the answer, 0 and 1, many times your data is very widespread,"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 301.79904,
+        "end": 305.79904,
+        "text": " in 3 digit, 4 digit, decimal point, 0.000"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 305.79904,
+        "end": 307.79904,
+        "text": " means this much variety"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 307.79904,
+        "end": 311.79904,
+        "text": " this much variety, these ranges are very diverse"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 311.79904,
+        "end": 313.79904,
+        "text": " so this can be confusing"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 313.79904,
+        "end": 315.79904,
+        "text": " so to remove confusion"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 315.79904,
+        "end": 317.79904,
+        "text": " and to scale your respective features"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 317.79904,
+        "end": 319.79904,
+        "text": " in a standard range"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 319.79904,
+        "end": 321.79904,
+        "text": " you can use your mean max scalar"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 321.79904,
+        "end": 323.79904,
+        "text": " how can you do it?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 323.79904,
+        "end": 325.79904,
+        "text": " code wise, what is mathematics behind it?"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 325.79904,
+        "end": 327.79904,
+        "text": " formula wise"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 327.79904,
+        "end": 329.79904,
+        "text": " hopefully you understood what I told in this video"
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 329.79904,
+        "end": 333.79904,
+        "text": " If you like this video then please like it and share it with your friends."
+    },
+    {
+        "number": "4",
+        "title": "MinMax Scaler Preprocessing",
+        "start": 333.79904,
+        "end": 335.79904,
+        "text": " Thanks a lot for watching this video."
+    }
+]
