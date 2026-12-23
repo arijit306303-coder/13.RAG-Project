@@ -1,0 +1,1643 @@
+{
+    "chunks": [
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 0,
+            "end": 3,
+            "text": " Hello and welcome friends to 5 minutes engineering"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 3,
+            "end": 6,
+            "text": " Today's video is going to be amazing"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 6,
+            "end": 8,
+            "text": " Because in today's video"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 8,
+            "end": 12,
+            "text": " I am going to present a solution to a problem"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 12,
+            "end": 14,
+            "text": " See in the last video"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 14,
+            "end": 16,
+            "text": " We loaded the dataset"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 16,
+            "end": 18,
+            "text": " And understood it through head tail"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 18,
+            "end": 20,
+            "text": " And stopped"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 20,
+            "end": 22,
+            "text": " Now after that a problem came"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 22,
+            "end": 24,
+            "text": " Means I followed the same process"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 24,
+            "end": 28,
+            "text": " We loaded the dataset through read underscore csb"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 28,
+            "end": 32,
+            "text": " I have loaded the data frame, you can see it here through the head method"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 32,
+            "end": 36,
+            "text": " but here as soon as I saw the data, I can see a problem in it. Can you see it?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 36,
+            "end": 38,
+            "text": " No? Ok, I will show you the problem."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 38,
+            "end": 48,
+            "text": " Here, what is this doing? Yes, no, yes, no, yes, no, red, blue, green, small, medium, large, Delhi, Mumbai, Bangalore, Chennai, what is this?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 48,
+            "end": 50,
+            "text": " Why is this text?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 50,
+            "end": 54,
+            "text": " Because if you don't know one thing, it is a secret, listen carefully."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 54,
+            "end": 60,
+            "text": " SKLearn's models don't understand this language. They understand the language of numbers."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 60,
+            "end": 63,
+            "text": " For example, we don't understand the language of numbers."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 63,
+            "end": 66,
+            "text": " We understand only Sonnu, Munnu, Chinnu, Tinnu."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 66,
+            "end": 69,
+            "text": " But they don't understand Sonnu, Munnu, Tinnu, Chinnu."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 69,
+            "end": 71,
+            "text": " They understand the language of numbers."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 71,
+            "end": 73,
+            "text": " So, we need numbers here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 73,
+            "end": 74,
+            "text": " This is the problem."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 74,
+            "end": 76,
+            "text": " Data is in front of us."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 76,
+            "end": 78,
+            "text": " Now, we have to do ENCODE."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 78,
+            "end": 81,
+            "text": " That is, one of the technique, pre-processing."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 81,
+            "end": 88,
+            "text": " Although there are many such problems of different level, we can solve them through different pre-processing techniques."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 88,
+            "end": 91,
+            "text": " Today, I am bringing the first part of it pre-processed in front of you."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 91,
+            "end": 99,
+            "text": " In this, we are going to solve this problem that we need the terms and that too the equivalent meaning that you deliver."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 99,
+            "end": 102,
+            "text": " We don't want any randomness like this."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 102,
+            "end": 107,
+            "text": " We have to place up the terms that deliver this same meaning in an equivalent way here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 107,
+            "end": 109,
+            "text": " Let's say I have this purchased column."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 109,
+            "end": 111,
+            "text": " What is in this?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 111,
+            "end": 113,
+            "text": " Yes, No."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 113,
+            "end": 115,
+            "text": " Yes, No."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 115,
+            "end": 117,
+            "text": " So how to do?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 117,
+            "end": 119,
+            "text": " We have two techniques."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 119,
+            "end": 121,
+            "text": " One is label encoding and other is one hot encoding."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 121,
+            "end": 123,
+            "text": " Let's see visually and understand what is going on in these."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 123,
+            "end": 125,
+            "text": " It is very simple."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 125,
+            "end": 127,
+            "text": " First of all, let's talk about label encoding."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 127,
+            "end": 129,
+            "text": " What happens?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 129,
+            "end": 131,
+            "text": " As I say here, Yes and No."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 131,
+            "end": 133,
+            "text": " These are two categories."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 133,
+            "end": 135,
+            "text": " True."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 135,
+            "end": 139.24,
+            "text": " under our purchase column, we can see two categories of text"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 139.24,
+            "end": 140.44,
+            "text": " yes and no"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 140.44,
+            "end": 141.34,
+            "text": " do you know what I do?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 141.34,
+            "end": 142.14,
+            "text": " what I will do?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 142.14,
+            "end": 145.68,
+            "text": " I will say yes as let's say 1"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 145.68,
+            "end": 148.18,
+            "text": " and say no as 0"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 148.18,
+            "end": 149.42,
+            "text": " are you able to understand?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 149.42,
+            "end": 151.38,
+            "text": " if you see in the data"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 151.38,
+            "end": 152.22,
+            "text": " yes"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 152.22,
+            "end": 155.31999,
+            "text": " so see it is said 1"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 155.31999,
+            "end": 157.22,
+            "text": " see this is second record, no"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 157.22,
+            "end": 158.66,
+            "text": " so it is said 0"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 158.66,
+            "end": 159.66,
+            "text": " one minute, one minute sir"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 159.66,
+            "end": 160.92,
+            "text": " how did this happen?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 160.92,
+            "end": 163.36,
+            "text": " I am telling you, keep some patience"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 163.36,
+            "end": 164.96,
+            "text": " see what I did here"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 164.96,
+            "end": 167.85999,
+            "text": " Yes is number 1 and No is number 0."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 167.85999,
+            "end": 168.85999,
+            "text": " Now, what will happen?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 168.85999,
+            "end": 171.65999,
+            "text": " In your respective purchase column,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 171.65999,
+            "end": 175.06,
+            "text": " wherever Yes will be, it will be replaced with 1"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 175.06,
+            "end": 179.06,
+            "text": " and wherever No will be, it will be replaced with 0."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 179.06,
+            "end": 181.85999,
+            "text": " Meaning, without any meaning,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 181.85999,
+            "end": 194.30069,
+            "text": " you have converted your respective text into numbers And now these numbers can move forward because they will understand your model This is the simple meaning of label encoding"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 194.30069,
+            "end": 196.30069,
+            "text": " Let me show you one more example."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 196.30069,
+            "end": 198.30069,
+            "text": " If you see here red, blue, green."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 198.30069,
+            "end": 200.30069,
+            "text": " Let's say we have three colors."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 200.30069,
+            "end": 202.30069,
+            "text": " We have some product details here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 202.30069,
+            "end": 206.30069,
+            "text": " Their pricing, purchase, purchase, from which city, what is the size, what color."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 206.30069,
+            "end": 208.30069,
+            "text": " We have all these details of the product."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 208.30069,
+            "end": 209.30069,
+            "text": " So now the color is three colors."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 209.30069,
+            "end": 211.30069,
+            "text": " Red, blue, green."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 211.30069,
+            "end": 213.30069,
+            "text": " See here too how Funda will work."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 213.30069,
+            "end": 218.00069,
+            "text": " Let's say here is red respectively here is blue and green."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 218.00069,
+            "end": 221.00069,
+            "text": " So I will say red as number 0."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 221.00069,
+            "end": 223.00069,
+            "text": " I mean I will add number 0 with it."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 223.00069,
+            "end": 225.00069,
+            "text": " I will say this as number 1."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 225.00069,
+            "end": 227.50069,
+            "text": " Let's say here I will say number 2."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 227.50069,
+            "end": 232.30069,
+            "text": " So wherever red will be seen, it will be replaced with red text with 0."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 232.30069,
+            "end": 234.30069,
+            "text": " Wherever blue will be seen, it will be 1."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 234.30069,
+            "end": 235.50069,
+            "text": " Wherever green will be seen, it will be 2."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 235.50069,
+            "end": 239.80069,
+            "text": " Simple replacement policy without doing unearth of earth."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 239.80069,
+            "end": 243.1007,
+            "text": " This is the simple way of label encoding."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 243.1007,
+            "end": 247.9007,
+            "text": " This is how Funde encodes the data through FitTransform method."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 247.9007,
+            "end": 253.20068,
+            "text": " This is how the label encoding works."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 253.20068,
+            "end": 255.50069,
+            "text": " Let's see how it does it."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 255.50069,
+            "end": 257.20068,
+            "text": " Let's talk about a simple thing."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 257.20068,
+            "end": 262.20068,
+            "text": " Let's consider the data frame DF which contains all the data."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 262.20068,
+            "end": 265.50067,
+            "text": " I will show you the purchased column first."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 265.50067,
+            "end": 272.20068,
+            "text": " So, I take the purchased column in the data frame of DF."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 272.20068,
+            "end": 275.00067,
+            "text": " Let's say I take a variable in Y in its value."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 275.00067,
+            "end": 278.70068,
+            "text": " So, I have got Yes, No, Yes, Yes, No, No, Yes, Yes."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 278.70068,
+            "end": 283.8007,
+            "text": " Now, I do the label encoder which I have pre-processed in SKLearn."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 283.8007,
+            "end": 286.50067,
+            "text": " Can you see the address?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 286.50067,
+            "end": 290.8007,
+            "text": " These two things have been ordered from that address which will help in pre-processing."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 290.8007,
+            "end": 292.3007,
+            "text": " Which will solve a problem."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 292.3007,
+            "end": 294.3007,
+            "text": " label encoder"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 294.3007,
+            "end": 296.3007,
+            "text": " I have ordered one hot encoder"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 296.3007,
+            "end": 302.3007,
+            "text": " so let me define the variable object of label encoder"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 302.3007,
+            "end": 304.3007,
+            "text": " which will prove to be very useful for me"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 304.3007,
+            "end": 308.3007,
+            "text": " in calling the function fit transform"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 308.3007,
+            "end": 312.3007,
+            "text": " so using this respective name"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 312.3007,
+            "end": 314.3007,
+            "text": " I called fit transform method"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 314.3007,
+            "end": 316.3007,
+            "text": " and the y data"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 316.3007,
+            "end": 318.3007,
+            "text": " means yes no yes no yes no"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 318.3007,
+            "end": 320.3007,
+            "text": " the encoder data"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 320.3007,
+            "end": 325.3007,
+            "text": " and it provided me with encoded data in y underscore enc variable"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 325.3007,
+            "end": 329.3007,
+            "text": " and as soon as I printed y underscore enc variable"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 329.3007,
+            "end": 333.3007,
+            "text": " 1011 0011 01"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 333.3007,
+            "end": 337.3007,
+            "text": " now you are so smart that you can match it with yes no"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 337.3007,
+            "end": 342.3007,
+            "text": " 1011 yes no yes yes 0011 no no yes yes"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 342.3007,
+            "end": 344.3007,
+            "text": " it is equal to 01"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 344.3007,
+            "end": 347.3007,
+            "text": " I think you are understanding the thing here"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 347.3007,
+            "end": 353.50067,
+            "text": " But if you think, you will feel that sir, the matter is clear till here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 353.50067,
+            "end": 355.50067,
+            "text": " Right? The matter is clear till here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 355.50067,
+            "end": 358.20068,
+            "text": " What is this matter? Where does 0,1 come from?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 358.20068,
+            "end": 363.20068,
+            "text": " Because here we can see that yes, no, yes, yes, no, no, yes, yes, the song had stopped till here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 363.20068,
+            "end": 365.20068,
+            "text": " So is this the whole data?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 365.20068,
+            "end": 368.00067,
+            "text": " I have put 8 in the head method."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 368.00067,
+            "end": 371.20068,
+            "text": " If you understand the whole way, there are 10 samples in this data."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 371.20068,
+            "end": 384.60138,
+            "text": " And I said show only the first 8 samples That why it looks like 8 but it is actually 10 these 10 are the 0101 representation encoding by the label encoder"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 384.60138,
+            "end": 388.60138,
+            "text": " So, you have to understand these things in this depth. You don't have to be confused."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 388.60138,
+            "end": 390.60138,
+            "text": " Now, let's come to one hot encoder."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 390.60138,
+            "end": 393.60138,
+            "text": " Now, how does one hot encoding work? Let me give you an example of this."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 393.60138,
+            "end": 395.60138,
+            "text": " It is very simple and not a very difficult matter."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 395.60138,
+            "end": 397.60138,
+            "text": " One hot encoding."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 397.60138,
+            "end": 399.60138,
+            "text": " Now, let's understand the matter from yes or no."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 399.60138,
+            "end": 403.60138,
+            "text": " Let's say I have two categories of text in purchase."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 403.60138,
+            "end": 407.60138,
+            "text": " I will do one thing. Write yes here and write no here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 407.60138,
+            "end": 411.60138,
+            "text": " My sample number one."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 411.60138,
+            "end": 415.60138,
+            "text": " Did the sample number one purchase?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 415.60138,
+            "end": 419.60138,
+            "text": " Yes, it purchased. So below this one will come."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 419.60138,
+            "end": 423.60138,
+            "text": " Below this zero will come."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 423.60138,
+            "end": 427.60138,
+            "text": " Did the sample purchase the record? No, it did not."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 427.60138,
+            "end": 430.60138,
+            "text": " then below 0, 1 will come, below 0 will come."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 430.60138,
+            "end": 433.60138,
+            "text": " After that, we ask from third, have you purchased?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 433.60138,
+            "end": 436.60138,
+            "text": " Yes, I have purchased. Then here yes will come."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 436.60138,
+            "end": 439.60138,
+            "text": " No, it is not. Is it purchased?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 439.60138,
+            "end": 442.60138,
+            "text": " Then we ask from fourth, have you purchased? Yes, I have purchased."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 442.60138,
+            "end": 445.60138,
+            "text": " Then below 0, 1 will come. Now you are able to understand the pattern?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 445.60138,
+            "end": 448.60138,
+            "text": " That here respectively for every sample"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 448.60138,
+            "end": 451.60138,
+            "text": " our small, small, small vector"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 451.60138,
+            "end": 454.60138,
+            "text": " array is getting ready."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 454.60138,
+            "end": 457.60138,
+            "text": " Now understand how much space will be consumed in this."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 457.60138,
+            "end": 462.60138,
+            "text": " Now, it's okay, as long as we have the number of categories in the text less, let's say there are two here,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 462.60138,
+            "end": 467.60138,
+            "text": " then there is no problem, it is not a big deal, but if I have 100 categories here,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 467.60138,
+            "end": 473.60138,
+            "text": " then my respectively size of each area will be almost 100, the one below will also be 100,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 473.60138,
+            "end": 480.60138,
+            "text": " this will also be 100, this will also be 100 and for all your samples, the size of the area will be 100."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 480.60138,
+            "end": 484.60138,
+            "text": " So, think about it, how much space it consumes."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 484.60138,
+            "end": 487.60138,
+            "text": " So, till you have less than let's say text categories,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 487.60138,
+            "end": 488.60138,
+            "text": " one hot encoding is good."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 488.60138,
+            "end": 491.60138,
+            "text": " But if you have more categories, then label encoding is the best."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 491.60138,
+            "end": 493.60138,
+            "text": " Because it replaces them."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 493.60138,
+            "end": 496.60138,
+            "text": " It doesn't do any random thing."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 496.60138,
+            "end": 498.60138,
+            "text": " Because here, one will be below one text,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 498.60138,
+            "end": 500.60138,
+            "text": " rest will be zero."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 500.60138,
+            "end": 502.60138,
+            "text": " One shows presence, zero shows absence."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 502.60138,
+            "end": 504.60138,
+            "text": " It's that simple."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 504.60138,
+            "end": 508.60138,
+            "text": " Now, this thing, this program is being conducted here also."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 508.60138,
+            "end": 509.60138,
+            "text": " How is it being done?"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 509.60138,
+            "end": 514.3414,
+            "text": " First of all, see the one hot encoder object variable is made here and here you can see"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 514.3414,
+            "end": 516.8014,
+            "text": " I am trying to form a data frame."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 516.8014,
+            "end": 520.64136,
+            "text": " So what did you do here, this ENC name was transformed again with the help of this and"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 520.64136,
+            "end": 526.64136,
+            "text": " what is the work behind it in the back-end, I have shown you here, this is the program,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 526.64136,
+            "end": 532.64136,
+            "text": " right, and once this program is done, it will have to tell who it will be on, the values"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 532.64136,
+            "end": 536.64136,
+            "text": " in the purchased column of the data frame, yes no yes no, it has to conduct on them,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 536.64136,
+            "end": 543.64136,
+            "text": " and then after that put this 2 array funda so that you can get all the arrays for each record"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 543.64136,
+            "end": 547.64136,
+            "text": " and see if the result is visible in front of you or not"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 547.64136,
+            "end": 552.64136,
+            "text": " 0, 1, 0 means no and 1 means yes"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 552.64136,
+            "end": 555.64136,
+            "text": " so the first sample, did you purchase it or not"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 555.64136,
+            "end": 558.64136,
+            "text": " so here it is saying yes, 1 is below 1"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 558.64136,
+            "end": 561.64136,
+            "text": " so yes, the first one is purchased"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 561.64136,
+            "end": 562.64136,
+            "text": " second one"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 562.64136,
+            "end": 572.90204,
+            "text": " second one did you purchase no no second one because it is below zero yes third one third fourth purchased yes see is not purchased because it is below zero Yes the second one is not purchased Third and fourth are purchased Yes look the third and fourth are purchased and below that one is one"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 572.90204,
+            "end": 574.90204,
+            "text": " Now you can understand the point."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 574.90204,
+            "end": 576.90204,
+            "text": " This same program which I have shown you earlier in the video,"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 576.90204,
+            "end": 581.90204,
+            "text": " you will be able to see it in the practical implementation result oriented manner."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 581.90204,
+            "end": 583.90204,
+            "text": " If you want to do something else, let me take something else."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 583.90204,
+            "end": 585.90204,
+            "text": " Let me take color instead of array."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 585.90204,
+            "end": 587.90204,
+            "text": " Now see how many colors I have, three."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 587.90204,
+            "end": 589.90204,
+            "text": " So now see what will happen to the program."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 589.90204,
+            "end": 591.90204,
+            "text": " My array size will increase respectively."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 591.90204,
+            "end": 595.60205,
+            "text": " here first my 2 2 2 2 2 was enough per record"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 595.60205,
+            "end": 598.002,
+            "text": " 2 2 2 2 2 size was enough per record"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 598.002,
+            "end": 600.002,
+            "text": " because I had only 2 categories in the text"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 600.002,
+            "end": 602.002,
+            "text": " here I have"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 602.002,
+            "end": 605.40204,
+            "text": " red, blue, green"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 605.40204,
+            "end": 607.40204,
+            "text": " now for every record"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 607.40204,
+            "end": 609.40204,
+            "text": " if this product was red then 1 will be below this"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 609.40204,
+            "end": 611.40204,
+            "text": " rest below 0"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 611.40204,
+            "end": 613.40204,
+            "text": " in the next product what was it"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 613.40204,
+            "end": 615.40204,
+            "text": " second one was blue so below this 1 will be"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 615.40204,
+            "end": 617.40204,
+            "text": " rest below 0"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 617.40204,
+            "end": 619.40204,
+            "text": " in the third record what was it green so below this 1 will be"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 619.40204,
+            "end": 621.40204,
+            "text": " rest below 0"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 621.40204,
+            "end": 626.16205,
+            "text": " the size has increased and you can see the same size practically here and you can see"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 626.16205,
+            "end": 627.16205,
+            "text": " the result also while increasing."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 627.16205,
+            "end": 633.52203,
+            "text": " So what I do is, all this copy paste is exactly the same thing, I have just put the color"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 633.52203,
+            "end": 635.52203,
+            "text": " here instead of purchase, but that's it."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 635.52203,
+            "end": 640.762,
+            "text": " And here my data frame is 0, 1, 2, red, green, blue."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 640.762,
+            "end": 644.96204,
+            "text": " So if you see first, let's say I have taken red here, my first color is red of the first"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 644.96204,
+            "end": 649.72205,
+            "text": " sample, so let's say I have called it red with the name 2, so this is nothing but the"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 649.72205,
+            "end": 654.78204,
+            "text": " red, which is below here. After that, we will see, respectively, here is blue, in the second"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 654.78204,
+            "end": 660.42206,
+            "text": " one, it is blue. So, this is my blue. So, this is considered as a blue, this is considered"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 660.42206,
+            "end": 665.22205,
+            "text": " as a green, this is considered as a red. I hope you are getting this respective point."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 665.22205,
+            "end": 670.84204,
+            "text": " If you believe here, there must be some difficulty in understanding that which number is given"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 670.84204,
+            "end": 676.72205,
+            "text": " to whom. If I want to understand this, then inverse transform is also a thing which you"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 676.72205,
+            "end": 678.72205,
+            "text": " Let's see how it performs."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 678.72205,
+            "end": 681.72205,
+            "text": " Let's consider I have this funda here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 681.72205,
+            "end": 684.72205,
+            "text": " I want to know who has given 1 and who has given 0."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 684.72205,
+            "end": 686.72205,
+            "text": " Let's see how to apply inverse transform."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 686.72205,
+            "end": 690.72205,
+            "text": " I will just copy this and paste it here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 690.72205,
+            "end": 696.72205,
+            "text": " Instead of fit transform, I will apply inverse transform."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 696.72205,
+            "end": 704.72205,
+            "text": " I will provide this transformed area here."
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 704.72205,
+            "end": 709.882,
+            "text": " here it is clearly telling you that the one is basically said yes before that"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 709.882,
+            "end": 713.66205,
+            "text": " see this is yes equal to this zero is called no"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 713.66205,
+            "end": 718.40204,
+            "text": " see this one is irrespective yes see this one means you get an idea from this"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 718.40204,
+            "end": 722.78204,
+            "text": " by doing inverse transform you get to know that okay brother what you gave"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 722.78204,
+            "end": 726.48206,
+            "text": " the numbers for what text this also you have understood me"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 726.48206,
+            "end": 731.422,
+            "text": " so the benefits and disadvantages of both categories which are detailed explanation"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 731.422,
+            "end": 734.422,
+            "text": " and inverse transform also we have seen here"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 734.422,
+            "end": 737.422,
+            "text": " with the help of this respective video I think you must have got help"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 737.422,
+            "end": 740.422,
+            "text": " you must have understood all these funds"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 740.422,
+            "end": 743.422,
+            "text": " then like this video and subscribe to your favorite channel 5 minutes engineering"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 743.422,
+            "end": 746.422,
+            "text": " meet you in the next video"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 746.422,
+            "end": 749.422,
+            "text": " where there are many more pre-processing techniques"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 749.422,
+            "end": 752.422,
+            "text": " we will do them one by one in result oriented manner"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 752.422,
+            "end": 755.422,
+            "text": " with practical implementation using sklearn"
+        },
+        {
+            "number": "03",
+            "title": "Label Encoding and OneHot Encoding",
+            "start": 755.422,
+            "end": 757.422,
+            "text": " we will understand it completely"
+        }
+    ],
+    "text": " Hello and welcome friends to 5 minutes engineering Today's video is going to be amazing Because in today's video I am going to present a solution to a problem See in the last video We loaded the dataset And understood it through head tail And stopped Now after that a problem came Means I followed the same process We loaded the dataset through read underscore csb I have loaded the data frame, you can see it here through the head method but here as soon as I saw the data, I can see a problem in it. Can you see it? No? Ok, I will show you the problem. Here, what is this doing? Yes, no, yes, no, yes, no, red, blue, green, small, medium, large, Delhi, Mumbai, Bangalore, Chennai, what is this? Why is this text? Because if you don't know one thing, it is a secret, listen carefully. SKLearn's models don't understand this language. They understand the language of numbers. For example, we don't understand the language of numbers. We understand only Sonnu, Munnu, Chinnu, Tinnu. But they don't understand Sonnu, Munnu, Tinnu, Chinnu. They understand the language of numbers. So, we need numbers here. This is the problem. Data is in front of us. Now, we have to do ENCODE. That is, one of the technique, pre-processing. Although there are many such problems of different level, we can solve them through different pre-processing techniques. Today, I am bringing the first part of it pre-processed in front of you. In this, we are going to solve this problem that we need the terms and that too the equivalent meaning that you deliver. We don't want any randomness like this. We have to place up the terms that deliver this same meaning in an equivalent way here. Let's say I have this purchased column. What is in this? Yes, No. Yes, No. So how to do? We have two techniques. One is label encoding and other is one hot encoding. Let's see visually and understand what is going on in these. It is very simple. First of all, let's talk about label encoding. What happens? As I say here, Yes and No. These are two categories. True. under our purchase column, we can see two categories of text yes and no do you know what I do? what I will do? I will say yes as let's say 1 and say no as 0 are you able to understand? if you see in the data yes so see it is said 1 see this is second record, no so it is said 0 one minute, one minute sir how did this happen? I am telling you, keep some patience see what I did here Yes is number 1 and No is number 0. Now, what will happen? In your respective purchase column, wherever Yes will be, it will be replaced with 1 and wherever No will be, it will be replaced with 0. Meaning, without any meaning, you have converted your respective text into numbers And now these numbers can move forward because they will understand your model This is the simple meaning of label encoding Let me show you one more example. If you see here red, blue, green. Let's say we have three colors. We have some product details here. Their pricing, purchase, purchase, from which city, what is the size, what color. We have all these details of the product. So now the color is three colors. Red, blue, green. See here too how Funda will work. Let's say here is red respectively here is blue and green. So I will say red as number 0. I mean I will add number 0 with it. I will say this as number 1. Let's say here I will say number 2. So wherever red will be seen, it will be replaced with red text with 0. Wherever blue will be seen, it will be 1. Wherever green will be seen, it will be 2. Simple replacement policy without doing unearth of earth. This is the simple way of label encoding. This is how Funde encodes the data through FitTransform method. This is how the label encoding works. Let's see how it does it. Let's talk about a simple thing. Let's consider the data frame DF which contains all the data. I will show you the purchased column first. So, I take the purchased column in the data frame of DF. Let's say I take a variable in Y in its value. So, I have got Yes, No, Yes, Yes, No, No, Yes, Yes. Now, I do the label encoder which I have pre-processed in SKLearn. Can you see the address? These two things have been ordered from that address which will help in pre-processing. Which will solve a problem. label encoder I have ordered one hot encoder so let me define the variable object of label encoder which will prove to be very useful for me in calling the function fit transform so using this respective name I called fit transform method and the y data means yes no yes no yes no the encoder data and it provided me with encoded data in y underscore enc variable and as soon as I printed y underscore enc variable 1011 0011 01 now you are so smart that you can match it with yes no 1011 yes no yes yes 0011 no no yes yes it is equal to 01 I think you are understanding the thing here But if you think, you will feel that sir, the matter is clear till here. Right? The matter is clear till here. What is this matter? Where does 0,1 come from? Because here we can see that yes, no, yes, yes, no, no, yes, yes, the song had stopped till here. So is this the whole data? I have put 8 in the head method. If you understand the whole way, there are 10 samples in this data. And I said show only the first 8 samples That why it looks like 8 but it is actually 10 these 10 are the 0101 representation encoding by the label encoder So, you have to understand these things in this depth. You don't have to be confused. Now, let's come to one hot encoder. Now, how does one hot encoding work? Let me give you an example of this. It is very simple and not a very difficult matter. One hot encoding. Now, let's understand the matter from yes or no. Let's say I have two categories of text in purchase. I will do one thing. Write yes here and write no here. My sample number one. Did the sample number one purchase? Yes, it purchased. So below this one will come. Below this zero will come. Did the sample purchase the record? No, it did not. then below 0, 1 will come, below 0 will come. After that, we ask from third, have you purchased? Yes, I have purchased. Then here yes will come. No, it is not. Is it purchased? Then we ask from fourth, have you purchased? Yes, I have purchased. Then below 0, 1 will come. Now you are able to understand the pattern? That here respectively for every sample our small, small, small vector array is getting ready. Now understand how much space will be consumed in this. Now, it's okay, as long as we have the number of categories in the text less, let's say there are two here, then there is no problem, it is not a big deal, but if I have 100 categories here, then my respectively size of each area will be almost 100, the one below will also be 100, this will also be 100, this will also be 100 and for all your samples, the size of the area will be 100. So, think about it, how much space it consumes. So, till you have less than let's say text categories, one hot encoding is good. But if you have more categories, then label encoding is the best. Because it replaces them. It doesn't do any random thing. Because here, one will be below one text, rest will be zero. One shows presence, zero shows absence. It's that simple. Now, this thing, this program is being conducted here also. How is it being done? First of all, see the one hot encoder object variable is made here and here you can see I am trying to form a data frame. So what did you do here, this ENC name was transformed again with the help of this and what is the work behind it in the back-end, I have shown you here, this is the program, right, and once this program is done, it will have to tell who it will be on, the values in the purchased column of the data frame, yes no yes no, it has to conduct on them, and then after that put this 2 array funda so that you can get all the arrays for each record and see if the result is visible in front of you or not 0, 1, 0 means no and 1 means yes so the first sample, did you purchase it or not so here it is saying yes, 1 is below 1 so yes, the first one is purchased second one second one did you purchase no no second one because it is below zero yes third one third fourth purchased yes see is not purchased because it is below zero Yes the second one is not purchased Third and fourth are purchased Yes look the third and fourth are purchased and below that one is one Now you can understand the point. This same program which I have shown you earlier in the video, you will be able to see it in the practical implementation result oriented manner. If you want to do something else, let me take something else. Let me take color instead of array. Now see how many colors I have, three. So now see what will happen to the program. My array size will increase respectively. here first my 2 2 2 2 2 was enough per record 2 2 2 2 2 size was enough per record because I had only 2 categories in the text here I have red, blue, green now for every record if this product was red then 1 will be below this rest below 0 in the next product what was it second one was blue so below this 1 will be rest below 0 in the third record what was it green so below this 1 will be rest below 0 the size has increased and you can see the same size practically here and you can see the result also while increasing. So what I do is, all this copy paste is exactly the same thing, I have just put the color here instead of purchase, but that's it. And here my data frame is 0, 1, 2, red, green, blue. So if you see first, let's say I have taken red here, my first color is red of the first sample, so let's say I have called it red with the name 2, so this is nothing but the red, which is below here. After that, we will see, respectively, here is blue, in the second one, it is blue. So, this is my blue. So, this is considered as a blue, this is considered as a green, this is considered as a red. I hope you are getting this respective point. If you believe here, there must be some difficulty in understanding that which number is given to whom. If I want to understand this, then inverse transform is also a thing which you Let's see how it performs. Let's consider I have this funda here. I want to know who has given 1 and who has given 0. Let's see how to apply inverse transform. I will just copy this and paste it here. Instead of fit transform, I will apply inverse transform. I will provide this transformed area here. here it is clearly telling you that the one is basically said yes before that see this is yes equal to this zero is called no see this one is irrespective yes see this one means you get an idea from this by doing inverse transform you get to know that okay brother what you gave the numbers for what text this also you have understood me so the benefits and disadvantages of both categories which are detailed explanation and inverse transform also we have seen here with the help of this respective video I think you must have got help you must have understood all these funds then like this video and subscribe to your favorite channel 5 minutes engineering meet you in the next video where there are many more pre-processing techniques we will do them one by one in result oriented manner with practical implementation using sklearn we will understand it completely"
+}

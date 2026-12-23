@@ -7,3 +7,5 @@ unused/
 __pycache__/
 .venv/
 venv/
+
+read_chunks.py
