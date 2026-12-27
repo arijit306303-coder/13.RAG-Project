@@ -2,14 +2,27 @@ import requests
 import os
 import json
 import pandas as pd
-import numpy as np
-from sklearn.metrics.pairwise import cosine_similarity
+import joblib
 
 def create_embeddings(text_list):
-    r = requests.post("http://localhost:11434/api/embed", json={
-        "model": "bge-m3",
-        "input": text_list
-    })
+
+    all_embeddings = []
+
+    for i in range(0, len(text_list), 8):
+        batch = text_list[i:i+8]
+
+        r = requests.post("http://localhost:11434/api/embed",
+        json={
+            "model": "bge-m3",
+            "input": batch
+        }, timeout=300
+        )
+        response = r.json()
+        if 'embeddings' not in response:
+            raise Exception(f"Ollama API Error: {response}")
+
+        all_embeddings.extend(response['embeddings'])
+    return all_embeddings
 
     embeddigs = r.json()['embeddings']
     return embeddigs
@@ -32,27 +45,14 @@ for file in jsons:
         chunk_id += 1
         my_dict.append(chunk)
 
-        # if(i==5): # Read 5 chunksfor now
-        #     break
-    break
 
 # print(my_dict)        
 print(f"Total chunks embedded: {len(my_dict)}")
 
 df = pd.DataFrame.from_records(my_dict)
-# print(df)
+# Save this dataframe
+joblib.dump(df, 'embeddings.joblib')
 
-incoming_query = input("Ask a Question: ")
-question_embedding = create_embeddings([incoming_query])[0]
-# print(question_embedding)
+print('Your file created')
 
-# Find Similarities of question embedding with our embeddings
-# print(np.vstack(df['embedding'].values))
-# print(np.vstack(df['embedding'].shape))
-similarity = cosine_similarity(np.vstack(df['embedding']), [question_embedding]).flatten()
-print(similarity)
-top_results = 3
-max_index = similarity.argsort()[::-1][0: top_results]
-print(max_index)
-new_df = df.loc[max_index]
-print(new_df[["title", "number", "text"]])
+
