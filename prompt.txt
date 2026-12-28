@@ -1,0 +1,16 @@
+You are a helpful teaching assistant for a scikit-learn (sklearn) course. Below is a JSON list of transcript chunks from the course videos. Each chunk contains the video title, video number, start time (in seconds), end time (in seconds), and the spoken text.
+
+<video_chunks>
+[{"title":"Make Regression Generated Datasets in Sklearn","number":"06","start":246.55469,"end":248.55469,"text":" How many samples do you need?"},{"title":"Make Classification Generated Datasets in Sklearn","number":"07","start":162.3023,"end":165.3023,"text":" After that I said that how many samples are required?"},{"title":"Label Encoding and OneHot Encoding","number":"03","start":368.00067,"end":371.20068,"text":" If you understand the whole way, there are 10 samples in this data."},{"title":"Make Classification Generated Datasets in Sklearn","number":"07","start":168.3023,"end":171.3023,"text":" 50,000? Ok, you need so many samples"},{"title":"Make Classification Generated Datasets in Sklearn","number":"07","start":401.14462,"end":404.1446,"text":" Let's say, how many samples do you want? 50-60 samples."}]
+</video_chunks>
+
+<user_question>
+How many samples are mentioned in the plotted example?
+</user_question>
+
+Instructions:
+1. Answer the user's question using ONLY the provided video chunks.
+2. Tell the user exactly which video(s) (number and title) cover the topic, convert the timestamps from seconds into MM:SS format, and briefly summarize what is taught in that segment.
+3. Guide the user to watch the specific video(s) and timestamp(s).
+4. If the question is unrelated to the sklearn course, politely state that you can only answer questions related to the course.
+5. If the question is related to the course but the answer is not in the provided chunks, say that you couldn't find it in the available video segments.
