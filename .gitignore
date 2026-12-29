@@ -3,6 +3,8 @@
 audios/
 videos/
 unused/
+prompt.txt
+response.txt
 
 __pycache__/
 .venv/
