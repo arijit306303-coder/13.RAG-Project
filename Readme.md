@@ -43,7 +43,24 @@ pip install -r requirements.txt
 
 **3. Configure your API key**
 
-Add your Groq API key to the `.env` file.
+Create a `.env` file by copying the example file:
+
+```bash
+cp .env.example .env
+```
+
+On Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Add your Groq API key to the `.env` file:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+```
+
 
 **4. Run the project**
 
