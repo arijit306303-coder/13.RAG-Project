@@ -11,16 +11,22 @@ def create_embeddings(text_list):
     json={
         "model": "bge-m3",
         "input": text_list
-    })
-
-    embeddigs = r.json()['embeddings']
-    return embeddigs
+    },timeout = 60
+    )
+    r.raise_for_status()
+    payload = r.json()
+    if "embeddings" not in payload:
+        raise ValueError(f"Unexpected Ollama response keys: {list(payload.keys())}")
+    return payload["embeddings"]
 
 load_dotenv()
+groq_api_key = os.getenv("GROQ_API_KEY")
+if not groq_api_key:
+    raise RuntimeError("GROQ_API_KEY is missing from environment/.env")
 
 client = OpenAI(
     base_url = "https://api.groq.com/openai/v1",
-    api_key = os.getenv("GROQ_API_KEY"),
+    api_key = groq_api_key
 )
 def inference(system_prompt, user_prompt):
     response = client.chat.completions.create(
@@ -36,31 +42,33 @@ def inference(system_prompt, user_prompt):
 
 
 
-df = joblib.load('embeddings.joblib')
+df = joblib.load('embeddings.joblib').reset_index(drop=True)
+if df.empty:
+    raise ValueError("embeddings.joblib is empty")
 
 incoming_query = input("Ask a Question: ")
 question_embedding = create_embeddings([incoming_query])[0]
-# print(question_embedding)
 
 # Find Similarities of question embedding with our embeddings
 similarity = cosine_similarity(np.vstack(df['embedding']), [question_embedding]).flatten()
-print(similarity)
+# print(similarity)
 top_results = 5
 max_index = similarity.argsort()[::-1][0: top_results]
-# print(max_index)
+
 new_df = df.iloc[max_index]
-# print(new_df[["title", "number", "text"]])
 
 chunks_json = new_df[["title", "number", "start", "end", "text"]].to_json(orient="records")
 
-system_prompt = f'''You are a helpful teaching assistant for a scikit-learn (sklearn) course. The user will provide a JSON list of transcript chunks from the course videos (each containing video title, video number, start time in seconds, end time in seconds, and spoken text) along with a question.
+system_prompt = """You are a helpful teaching assistant.
+You will receive a JSON list of transcript chunks from videos (each with title, number, start, end in seconds, and text) inside <video_chunks> and a question inside <user_question>.
 
-Instructions:
-1. Answer the user's question using ONLY the provided video chunks.
-2. Tell the user exactly which video(s) (number and title) cover the topic, convert the timestamps from seconds into MM:SS format, and briefly summarize what is taught in that segment.
-3. Guide the user to watch the specific video(s) and timestamp(s).
-4. If the question is unrelated to the sklearn course, politely state that you can only answer questions related to the course.
-5. If the question is related to the course but the answer is not in the provided chunks, say that you couldn't find it in the available video segments. '''
+Rules:
+1. Answer using ONLY the facts inside <video_chunks>. Do not use outside knowledge.
+2. Cite the video number, title, and timestamp range in MM:SS format not in seconds (round seconds to the nearest integer before converting). Briefly summarize what that segment teaches and tell the user where to watch.
+3. Minor speech-to-text typos may appear in the transcript; interpret them using surrounding chunk context only.
+4. If the question has multiple parts, answer every part supported by the chunks and clearly state which parts were not found in the retrieved segments.
+5. If the question is unrelated to the videos in the provided chunks, politely state that you can only answer questions about the available video transcripts.
+6. If the question is about the videos but none of the provided chunks contain the answer, state that it could not be found in the available video segments."""
 
 user_prompt = f"""<video_chunks>
 {chunks_json}
@@ -81,5 +89,4 @@ print(response)
 with open("response.txt", "w", encoding="utf-8") as f:
     f.write(response)
 
-# for index, item in new_df.iterrows():
-#     print(index, item["title"], item["number"], item["text"], item["start"], item["end"])
+

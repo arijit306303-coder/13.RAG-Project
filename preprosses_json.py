@@ -24,16 +24,16 @@ def create_embeddings(text_list):
         all_embeddings.extend(response['embeddings'])
     return all_embeddings
 
-    embeddigs = r.json()['embeddings']
-    return embeddigs
 
-jsons = os.listdir("jsons")
+jsons = os.listdir("newjsons")
 my_dict = []
 chunk_id = 0
 
 for file in jsons:
+    if file.endswith(".json"):
+        continue
     print(f"Processing {file}...")
-    with open(f"jsons/{file}") as f:
+    with open(f"newjsons/{file}", encoding='utf-8') as f:
         content = json.load(f)
 
     texts = [c['text'] for c in content['chunks']]
@@ -50,7 +50,7 @@ for file in jsons:
 print(f"Total chunks embedded: {len(my_dict)}")
 
 df = pd.DataFrame.from_records(my_dict)
-# Save this dataframe
+# Save this dataframe 
 joblib.dump(df, 'embeddings.joblib')
 
 print('Your file created')
