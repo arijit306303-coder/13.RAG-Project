@@ -3,7 +3,10 @@
 audios/
 videos/
 unused/
+jsons/
+newjsons/
 prompt.txt
+embeddings.joblib
 response.txt
 
 __pycache__/
