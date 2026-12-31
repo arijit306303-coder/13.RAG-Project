@@ -1,15 +1,69 @@
-# How to use this RAG AI Teaching assistant
-## step 1 - Collect your videos
-Move all your video files to videos folder.
+# Video RAG Assistant
 
-## step 2 - Convert to mp3
-By running video_to_mp3 convert all videos to audio.
+### A Retrieval-Augmented Generation System for Educational Video Question Answering
 
-## step 3 - Convert mp3 to json
-Run mp3_to_json so all mp3s convert to json.
+Video RAG Assistant is a Python-based RAG project that allows users to ask questions about educational videos and receive AI-generated answers based on their transcripts.
 
-## step 4 - Convert json files to vector
-Use the preprocess_json file to convert the json files to a dataframe with Embedding and save as a joblib pickle.
+## How It Works
 
-## step 5 - Generate prompt and feed to LLM 
-Read the joblib file and load it into the memory. Then create a relevant prompt as the user query and feed it to the LLm.
+1. **Video to Audio:** Extracts audio from educational videos using FFmpeg.
+2. **Audio to Text:** Transcribes audio into text with timestamps.
+3. **Text Processing:** Processes transcript data into manageable chunks.
+4. **Embedding Generation:** Generates embeddings using the BGE-M3 model through Ollama.
+5. **Information Retrieval:** Retrieves relevant transcript chunks using cosine similarity.
+6. **Answer Generation:** Uses an LLM to generate answers based on the retrieved context.
+
+## Tech Stack
+
+- Python
+- FFmpeg
+- Groq API
+- Whisper
+- Ollama
+- BGE-M3
+- NumPy
+- Pandas
+- Scikit-learn
+- Joblib
+
+## Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/arijit306303-coder/video-rag-assistant.git
+cd video-rag-assistant
+```
+
+**2. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**3. Configure your API key**
+
+Add your Groq API key to the `.env` file.
+
+**4. Run the project**
+
+Execute the Python scripts in the following order:
+
+1. `video_to_mp3.py`
+2. `mp3_to_json.py`
+3. `merge_chunks.py`
+4. `preprosses_json.py`
+5. `prosses_incoming.py`
+
+## Future Improvements
+
+- Develop a web-based interface.
+- Improve retrieval accuracy.
+- Support multiple video collections.
+- Add direct video playback from timestamps.
+
+## Author
+
+**Arijit Dash**
+
+GitHub: [@arijit306303-coder](https://github.com/arijit306303-coder)
