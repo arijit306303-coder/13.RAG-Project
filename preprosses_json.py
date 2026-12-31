@@ -30,7 +30,7 @@ my_dict = []
 chunk_id = 0
 
 for file in jsons:
-    if file.endswith(".json"):
+    if not file.endswith(".json"):
         continue
     print(f"Processing {file}...")
     with open(f"newjsons/{file}", encoding='utf-8') as f:
